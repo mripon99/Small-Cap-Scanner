@@ -4,6 +4,8 @@ const capFmt = n => n == null ? "—" : n >= 1e9 ? `$${(n/1e9).toFixed(2)}B` : `
 const pctFmt = n => `${n > 0 ? "+" : ""}${Number(n).toFixed(2)}%`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let stocks = [];
+let sortKey = null;
+let sortDirection = 1;
 
 function sparkline(values){
   if(!values || !values.length) return '<span class="muted-small">No MACD data</span>';
