@@ -43,20 +43,25 @@ def grouped_for_date(day):
                    {"adjusted":"true"})
 
 def find_latest_sessions():
-    # Search backward to accommodate weekends, holidays, and delayed publication.
-    today = datetime.now(ZoneInfo("America/New_York")).date()
+    # Massive Stocks Basic publishes completed daily bars
+    # at 8:15 PM Eastern Time.
+    now = datetime.now(ZoneInfo("America/New_York"))
+    today = now.date()
+
+    # Before 8:15 PM on a weekday, use the previous date.
+    first_date = today
+    if now.weekday() < 5 and (now.hour, now.minute) < (20, 15):
+        first_date = today - timedelta(days=1)
+
     found = []
     for offset in range(0, 12):
-        d = today - timedelta(days=offset)
+        d = first_date - timedelta(days=offset)
+
         if d.weekday() >= 5:
             continue
+
         payload = grouped_for_date(d)
         results = payload.get("results") or []
-        if results:
-            found.append((d, results))
-            if len(found) == 2:
-                return found[0], found[1]
-    raise RuntimeError("Could not find two recent trading sessions with grouped daily data.")
 
 def calc_ema(values, period):
     alpha = 2 / (period + 1)
