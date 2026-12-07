@@ -72,5 +72,22 @@ async function load(){
   render();
  }catch(e){document.getElementById("notice").textContent=e.message+" The first daily scan may not have run yet.";document.getElementById("notice").classList.add("error");}
 }
+document.querySelectorAll("th[data-sort]").forEach(th=>{
+  th.style.cursor="pointer";
+
+  th.addEventListener("click",()=>{
+    const key=th.dataset.sort;
+
+    if(sortKey===key){
+      sortDirection*=-1;
+    }else{
+      sortKey=key;
+      sortDirection=key==="change_pct"?1:-1;
+    }
+
+    render();
+  });
+});
+
 document.getElementById("search").addEventListener("input",render);
 load();
