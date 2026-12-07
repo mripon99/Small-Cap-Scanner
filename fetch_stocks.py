@@ -65,8 +65,8 @@ def find_latest_sessions():
 
 print(f"Checking Massive data for {d}...", flush=True)
 
-        payload = grouped_for_date(d)
-        results = payload.get("results") or []
+payload = grouped_for_date(d)
+results = payload.get("results") or []
 
         if results:
             found.append((d, results))
