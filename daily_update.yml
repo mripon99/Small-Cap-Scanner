@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # 23:30 UTC, after the U.S. market close. The script finds the latest completed sessions.
-    - cron: "30 23 * * 1-5"
+- cron: "0 3 * * 2-6"
 
 permissions:
   contents: write
