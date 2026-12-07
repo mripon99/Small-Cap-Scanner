@@ -131,21 +131,7 @@ def process():
             decliners.append((change,ticker,float(close)))
     decliners.sort(key=lambda x:x[0])
     print(f"{session_date}: found {len(decliners)} negative movers; checking up to {MAX_CANDIDATES} market caps.")
-
-    selected=[]
-    checked=0
-    end_date=session_date
-    start_date=end_date-timedelta(days=370)
-    for change,ticker,close in decliners[:MAX_CANDIDATES]:
-    checked += 1
-    print(f"Checking candidate {checked} of {MAX_CANDIDATES}: {ticker}", flush=True)
-    try:
-            overview=get_ticker_overview(ticker)
-            cap=overview.get("market_cap")
-            name=overview.get("name") or ticker
-            if cap is None or not (MIN_CAP <= float(cap) <= MAX_CAP):
-                continue
-            bars=get_daily_history(ticker,start_date,end_date)
+C         bars=get_daily_history(ticker,start_date,end_date)
             macd=calculate_macd(bars)
             if not macd:
                 continue
