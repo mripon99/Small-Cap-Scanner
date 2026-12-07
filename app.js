@@ -13,6 +13,36 @@ function sparkline(values){
   const gap=4,bw=(w-gap*(values.length-1))/values.length;
   return `<svg class="spark" viewBox="0 0 ${w} ${h}" role="img" aria-label="Five-day MACD histogram">${values.map((v,i)=>{const bh=Math.max(2,Math.abs(v)/max*14);const x=i*(bw+gap);const y=v>=0?mid-bh:mid;return `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="2" fill="${v>=0?'#2bd6a0':'#ff657a'}"/>`}).join("")}<line x1="0" y1="${mid}" x2="${w}" y2="${mid}" stroke="#64758e" stroke-width=".8"/></svg>`;
 }
+function signalFor(s){
+  const values=(s.macd?.histogram||[])
+    .map(x=>Number(x.value))
+    .filter(Number.isFinite);
+
+  if(values.length<2){
+    return {label:"No Signal",className:"neutral"};
+  }
+
+  const latest=values[values.length-1];
+  const previous=values[values.length-2];
+
+  if(latest>0 && previous<=0){
+    return {label:"Bullish Reversal",className:"bullish"};
+  }
+
+  if(latest>previous && latest>0){
+    return {label:"Bullish Momentum",className:"bullish"};
+  }
+
+  if(latest>previous && latest<=0){
+    return {label:"Early Improvement",className:"early"};
+  }
+
+  if(latest<previous){
+    return {label:"Bearish",className:"bearish"};
+  }
+
+  return {label:"Neutral",className:"neutral"};
+}
 function detailMarkup(s){
  const macd=s.macd||{};
  const highs=(s.highs||[]).map(x=>`<div class="extreme-item"><span>${esc(x.date)}</span><span>${money(x.price)}</span></div>`).join("")||'<span class="muted-small">Unavailable</span>';
