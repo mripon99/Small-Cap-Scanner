@@ -40,3 +40,37 @@
   color: #9aabc2 !important;
   background: rgba(154,171,194,.18);
 }
+/* Historical stock tracking */
+.history-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+  font-size: 10px;
+  color: #9aabc2;
+}
+
+.history-status {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.history-status.new {
+  color: #2bd6a0;
+  background: rgba(43,214,160,.16);
+}
+
+.history-status.continuing {
+  color: #64a9ff;
+  background: rgba(100,169,255,.16);
+}
+
+.history-status.returning {
+  color: #f5bd4f;
+  background: rgba(245,189,79,.16);
+}
