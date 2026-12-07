@@ -139,8 +139,9 @@ def process():
     end_date=session_date
     start_date=end_date-timedelta(days=370)
     for change,ticker,close in decliners[:MAX_CANDIDATES]:
-        checked += 1
-        try:
+    checked += 1
+    print(f"Checking candidate {checked} of {MAX_CANDIDATES}: {ticker}", flush=True)
+    try:
             overview=get_ticker_overview(ticker)
             cap=overview.get("market_cap")
             name=overview.get("name") or ticker
