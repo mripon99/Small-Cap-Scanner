@@ -63,24 +63,22 @@ def find_latest_sessions():
         if d.weekday() >= 5:
             continue
 
-print(f"Checking Massive data for {d}...", flush=True)
+        print(f"Checking Massive data for {d}...", flush=True)
 
-payload = grouped_for_date(d)
-results = payload.get("results") or []
+        payload = grouped_for_date(d)
+        results = payload.get("results") or []
 
         if results:
             found.append((d, results))
-print(f"Found data for {d}.", flush=True)
+            print(f"Found data for {d}.", flush=True)
 
             if len(found) == 2:
                 return found[0], found[1]
 
-    # Never silently return None.
     raise RuntimeError(
         "Could not find two completed trading sessions. "
         "Check Massive API access and data availability."
     )
-
 
 def calc_ema(values, period):
     alpha = 2 / (period + 1)
