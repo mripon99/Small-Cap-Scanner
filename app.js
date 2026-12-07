@@ -26,7 +26,26 @@ function detailMarkup(s){
 }
 function render(){
  const q=document.getElementById("search").value.trim().toLowerCase();
- const visible=stocks.filter(s=>(s.ticker+" "+s.name).toLowerCase().includes(q));
+ let visible=stocks.filter(s=>(s.ticker+" "+s.name).toLowerCase().includes(q));
+
+if(sortKey){
+  visible.sort((a,b)=>{
+    let av, bv;
+
+    if(sortKey==="change_pct"){
+      av=Number(a.change_pct ?? 0);
+      bv=Number(b.change_pct ?? 0);
+    }else if(sortKey==="market_cap"){
+      av=Number(a.market_cap ?? 0);
+      bv=Number(b.market_cap ?? 0);
+    }else if(sortKey==="macd"){
+      av=Number(a.macd?.latest_histogram ?? 0);
+      bv=Number(b.macd?.latest_histogram ?? 0);
+    }
+
+    return (av-bv)*sortDirection;
+  });
+}
  const body=document.getElementById("stock-rows");
  body.innerHTML=visible.map((s,i)=>`<tr class="stock-row" data-ticker="${esc(s.ticker)}">
  <td>${i+1}</td><td><a class="ticker" href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">${esc(s.ticker)}</a><div class="company">${esc(s.name)}</div></td>
