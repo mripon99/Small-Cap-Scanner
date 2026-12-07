@@ -114,6 +114,50 @@ def get_daily_history(ticker, start, end):
 def date_from_bar(bar):
     return datetime.fromtimestamp(bar["t"]/1000,timezone.utc).date().isoformat()
 
+def update_screening_history(session_date, previous_date, selected):
+    history_path = Path("data/history.json")
+
+    if history_path.exists():
+        history = json.loads(history_path.read_text(encoding="utf-8"))
+    else:
+        history = {"records": []}
+
+    record = {
+        "session_date": session_date.isoformat(),
+        "comparison_session": previous_date.isoformat(),
+        "stocks": [
+            {
+                "ticker": stock["ticker"],
+                "name": stock["name"],
+                "change_pct": stock["change_pct"],
+                "market_cap": stock["market_cap"],
+                "macd": stock["macd"]
+            }
+            for stock in selected
+        ]
+    }
+
+    # Replace an existing record for this date instead of duplicating it.
+    history["records"] = [
+        item for item in history["records"]
+        if item["session_date"] != session_date.isoformat()
+    ]
+
+    history["records"].append(record)
+
+    # Keep records in chronological order.
+    history["records"].sort(key=lambda item: item["session_date"])
+
+    history_path.write_text(
+        json.dumps(history, indent=2),
+        encoding="utf-8"
+    )
+
+    print(
+        f"Screening history saved for {session_date}.",
+        flush=True
+    )
+    
 def process():
     latest, previous = find_latest_sessions()
     session_date, today_bars = latest
@@ -254,7 +298,9 @@ def process():
         json.dumps(output, indent=2),
         encoding="utf-8"
     )
-
+    update_screening_history(
+    session_date, previous_date, selected
+    )    
 
 if __name__=="__main__":
     process()
