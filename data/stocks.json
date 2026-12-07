@@ -2,7 +2,7 @@
   "provider": "Massive (Stocks Basic)",
   "session_date": "2026-12-04",
   "comparison_session": "2026-12-03",
-  "updated_at": "2026-12-07 22:07 UTC",
+  "updated_at": "2026-12-07 22:40 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
@@ -66,7 +66,12 @@
           "date": "2026-10-08",
           "price": 2.52
         }
-      ]
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
     },
     {
       "ticker": "RACC",
@@ -128,7 +133,12 @@
           "date": "2026-11-20",
           "price": 9.96
         }
-      ]
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
     },
     {
       "ticker": "CURV",
@@ -190,7 +200,12 @@
           "date": "2025-12-30",
           "price": 0.9559
         }
-      ]
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
     },
     {
       "ticker": "JLHL",
@@ -252,7 +267,12 @@
           "date": "2025-12-17",
           "price": 3.12
         }
-      ]
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
     }
   ],
   "note": "Checked 100 of the session's largest decliners. Found 4 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
