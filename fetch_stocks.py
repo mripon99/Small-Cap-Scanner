@@ -1,6 +1,7 @@
 import json
 import os
 import time
+import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -180,7 +181,7 @@ def process():
     }
     Path("data").mkdir(exist_ok=True)
     Path("data/stocks.json").write_text(json.dumps(output,indent=2),encoding="utf-8")
-    print(note)
+print(note, flush=True)
 
 if __name__=="__main__":
     process()
