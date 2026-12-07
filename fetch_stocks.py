@@ -118,54 +118,142 @@ def process():
     latest, previous = find_latest_sessions()
     session_date, today_bars = latest
     previous_date, prior_bars = previous
-    prior_close = {b["T"]:float(b["c"]) for b in prior_bars if b.get("T") and b.get("c") is not None}
-    decliners=[]
+
+    prior_close = {
+        b["T"]: float(b["c"])
+        for b in prior_bars
+        if b.get("T") and b.get("c") is not None
+    }
+
+    decliners = []
+
     for bar in today_bars:
-        ticker=bar.get("T")
-        close=bar.get("c")
-        old=prior_close.get(ticker)
+        ticker = bar.get("T")
+        close = bar.get("c")
+        old = prior_close.get(ticker)
+
         if not ticker or close is None or not old or old <= 0:
             continue
-        change=(float(close)-old)/old*100
+
+        change = (float(close) - old) / old * 100
+
         if change < 0:
-            decliners.append((change,ticker,float(close)))
-    decliners.sort(key=lambda x:x[0])
-    print(f"{session_date}: found {len(decliners)} negative movers; checking up to {MAX_CANDIDATES} market caps.")
-C         bars=get_daily_history(ticker,start_date,end_date)
-            macd=calculate_macd(bars)
+            decliners.append((change, ticker, float(close)))
+
+    decliners.sort(key=lambda x: x[0])
+
+    print(
+        f"{session_date}: found {len(decliners)} negative movers; "
+        f"checking up to {MAX_CANDIDATES} market caps.",
+        flush=True
+    )
+
+    selected = []
+    checked = 0
+
+    end_date = session_date
+    start_date = end_date - timedelta(days=370)
+
+    for change, ticker, close in decliners[:MAX_CANDIDATES]:
+        checked += 1
+
+        print(
+            f"Checking candidate {checked} of {MAX_CANDIDATES}: {ticker}",
+            flush=True
+        )
+
+        try:
+            overview = get_ticker_overview(ticker)
+            cap = overview.get("market_cap")
+            name = overview.get("name") or ticker
+
+            if cap is None:
+                continue
+
+            cap = float(cap)
+
+            if not MIN_CAP <= cap <= MAX_CAP:
+                continue
+
+            bars = get_daily_history(ticker, start_date, end_date)
+            macd = calculate_macd(bars)
+
             if not macd:
                 continue
-            sorted_highs=sorted(bars,key=lambda b:float(b.get("h",0)),reverse=True)[:3]
-            sorted_lows=sorted(bars,key=lambda b:float(b.get("l",float("inf"))))[:3]
-            selected.append({
-                "ticker":ticker,"name":name,"close":round(close,4),
-                "change_pct":round(change,4),"market_cap":round(float(cap)),
-                "macd":macd,
-                "highs":[{"date":date_from_bar(b),"price":round(float(b["h"]),4)} for b in sorted_highs],
-                "lows":[{"date":date_from_bar(b),"price":round(float(b["l"]),4)} for b in sorted_lows]
-            })
-            print(f"Qualified {len(selected)}/{TARGET_COUNT}: {ticker} ({cap:,.0f})")
-            if len(selected)>=TARGET_COUNT:
-                break
-        except requests.RequestException as exc:
-            print(f"Skipping {ticker}: request problem: {exc}")
-        except (KeyError,TypeError,ValueError,RuntimeError) as exc:
-            print(f"Skipping {ticker}: {exc}")
 
-    note=(f"Checked {checked} of the session's largest decliners. "
-          f"Found {len(selected)} stocks in the $50M–$300M market-cap range. "
-          f"Free data-plan request limits may prevent a full list of 20.")
-    output={
-        "provider":"Massive (Stocks Basic)",
-        "session_date":session_date.isoformat(),
-        "comparison_session":previous_date.isoformat(),
-        "updated_at":datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "market_cap_min":MIN_CAP,"market_cap_max":MAX_CAP,
-        "stocks":selected,"note":note,
-        "scan_complete":len(selected)>=TARGET_COUNT
+            sorted_highs = sorted(
+                bars,
+                key=lambda b: float(b.get("h", 0)),
+                reverse=True
+            )[:3]
+
+            sorted_lows = sorted(
+                bars,
+                key=lambda b: float(b.get("l", float("inf")))
+            )[:3]
+
+            selected.append({
+                "ticker": ticker,
+                "name": name,
+                "close": round(close, 4),
+                "change_pct": round(change, 4),
+                "market_cap": round(cap),
+                "macd": macd,
+                "highs": [
+                    {
+                        "date": date_from_bar(b),
+                        "price": round(float(b["h"]), 4)
+                    }
+                    for b in sorted_highs
+                ],
+                "lows": [
+                    {
+                        "date": date_from_bar(b),
+                        "price": round(float(b["l"]), 4)
+                    }
+                    for b in sorted_lows
+                ]
+            })
+
+            print(
+                f"Qualified {len(selected)}/{TARGET_COUNT}: "
+                f"{ticker} ({cap:,.0f})",
+                flush=True
+            )
+
+            if len(selected) >= TARGET_COUNT:
+                break
+
+        except requests.RequestException as exc:
+            print(f"Skipping {ticker}: request problem: {exc}", flush=True)
+
+        except (KeyError, TypeError, ValueError, RuntimeError) as exc:
+            print(f"Skipping {ticker}: {exc}", flush=True)
+
+    note = (
+        f"Checked {checked} of the session's largest decliners. "
+        f"Found {len(selected)} stocks in the $50M–$300M market-cap range. "
+        f"Free data-plan request limits may prevent a full list of 20."
+    )
+
+    output = {
+        "provider": "Massive (Stocks Basic)",
+        "session_date": session_date.isoformat(),
+        "comparison_session": previous_date.isoformat(),
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "market_cap_min": MIN_CAP,
+        "market_cap_max": MAX_CAP,
+        "stocks": selected,
+        "note": note,
+        "scan_complete": len(selected) >= TARGET_COUNT
     }
+
     Path("data").mkdir(exist_ok=True)
-    Path("data/stocks.json").write_text(json.dumps(output,indent=2),encoding="utf-8")
+
+    Path("data/stocks.json").write_text(
+        json.dumps(output, indent=2),
+        encoding="utf-8"
+    )
 
 
 if __name__=="__main__":
