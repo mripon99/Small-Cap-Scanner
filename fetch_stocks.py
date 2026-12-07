@@ -158,6 +158,74 @@ def update_screening_history(session_date, previous_date, selected):
         flush=True
     )
     
+def calculate_history_stats(session_date, selected):
+    history_path = Path("data/history.json")
+
+    history = json.loads(
+        history_path.read_text(encoding="utf-8")
+    )
+
+    records = sorted(
+        history["records"],
+        key=lambda item: item["session_date"]
+    )
+
+    previous_records = [
+        record for record in records
+        if record["session_date"] < session_date.isoformat()
+    ]
+
+    previous_tickers = set()
+
+    if previous_records:
+        previous_tickers = {
+            stock["ticker"]
+            for stock in previous_records[-1]["stocks"]
+        }
+
+    for stock in selected:
+        ticker = stock["ticker"]
+
+        appearances = sum(
+            1
+            for record in records
+            if any(
+                item["ticker"] == ticker
+                for item in record["stocks"]
+            )
+        )
+
+        streak = 0
+
+        for record in reversed(records):
+            tickers = {
+                item["ticker"]
+                for item in record["stocks"]
+            }
+
+            if ticker in tickers:
+                streak += 1
+            else:
+                break
+
+        appeared_before = any(
+            any(item["ticker"] == ticker for item in record["stocks"])
+            for record in previous_records
+        )
+
+        if ticker in previous_tickers:
+            status = "Continuing"
+        elif appeared_before:
+            status = "Returning"
+        else:
+            status = "New"
+
+        stock["history"] = {
+            "appearances": appearances,
+            "consecutive_appearances": streak,
+            "status": status
+        }
+        
 def process():
     latest, previous = find_latest_sessions()
     session_date, today_bars = latest
@@ -301,6 +369,13 @@ def process():
     update_screening_history(
         session_date, previous_date, selected
     )    
+    calculate_history_stats(session_date, selected)
 
+    output["stocks"] = selected
+
+    Path("data/stocks.json").write_text(
+        json.dumps(output, indent=2),
+        encoding="utf-8"
+    )
 if __name__=="__main__":
     process()
