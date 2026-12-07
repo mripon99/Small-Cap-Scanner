@@ -43,25 +43,43 @@ def grouped_for_date(day):
                    {"adjusted":"true"})
 
 def find_latest_sessions():
-    # Massive Stocks Basic publishes completed daily bars
-    # at 8:15 PM Eastern Time.
     now = datetime.now(ZoneInfo("America/New_York"))
     today = now.date()
 
-    # Before 8:15 PM on a weekday, use the previous date.
+    # Before 8:15 PM Eastern, today's daily bar
+    # may not be available yet.
     first_date = today
+
     if now.weekday() < 5 and (now.hour, now.minute) < (20, 15):
         first_date = today - timedelta(days=1)
 
     found = []
-    for offset in range(0, 12):
+
+    for offset in range(0, 15):
         d = first_date - timedelta(days=offset)
 
+        # Skip weekends.
         if d.weekday() >= 5:
             continue
 
+        print(f"Checking Massive data for {d}...")
+
         payload = grouped_for_date(d)
         results = payload.get("results") or []
+
+        if results:
+            found.append((d, results))
+            print(f"Found data for {d}.")
+
+            if len(found) == 2:
+                return found[0], found[1]
+
+    # Never silently return None.
+    raise RuntimeError(
+        "Could not find two completed trading sessions. "
+        "Check Massive API access and data availability."
+    )
+
 
 def calc_ema(values, period):
     alpha = 2 / (period + 1)
