@@ -181,7 +181,7 @@ def process():
     }
     Path("data").mkdir(exist_ok=True)
     Path("data/stocks.json").write_text(json.dumps(output,indent=2),encoding="utf-8")
-print(note, flush=True)
+
 
 if __name__=="__main__":
     process()
