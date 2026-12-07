@@ -77,8 +77,23 @@ if(sortKey){
   });
 }
  const body=document.getElementById("stock-rows");
- body.innerHTML=visible.map((s,i)=>`<tr class="stock-row" data-ticker="${esc(s.ticker)}">
- <td>${i+1}</td><td><a class="ticker" href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">${esc(s.ticker)}</a><div class="company">${esc(s.name)}</div><div class="signal ${signalFor(s).className}">${signalFor(s).label}</div></td>
+ body.innerHTML=visible.map((s,i)=>{
+ const history=s.history||{};
+ const status=history.status||"New";
+ const statusClass=status.toLowerCase();
+
+ return `<tr class="stock-row" data-ticker="${esc(s.ticker)}">
+ <td>${i+1}</td>
+ <td>
+ <a class="ticker" href="https://www.tradingview.com/chart/?symbol=${encodeURIComponent(s.ticker)}" target="_blank" rel="noopener">${esc(s.ticker)}</a>
+ <div class="company">${esc(s.name)}</div>
+ <div class="signal ${signalFor(s).className}">${signalFor(s).label}</div>
+ <div class="history-info">
+ <span class="history-status ${statusClass}">${esc(status)}</span>
+ <span>${Number(history.appearances||0)} appearances</span>
+ <span>${Number(history.consecutive_appearances||0)} consecutive</span>
+ </div>
+ </td>
  <td class="price">${money(s.close)}</td><td class="right negative">${pctFmt(s.change_pct)}</td><td class="cap">${capFmt(s.market_cap)}</td><td>${sparkline(s.macd?.histogram?.map(x=>x.value)||[])}</td><td><button class="expand-btn" aria-expanded="false">Details +</button></td></tr>`).join("");
  document.getElementById("empty").hidden=visible.length!==0;
  body.querySelectorAll(".expand-btn").forEach(btn=>btn.addEventListener("click",()=>{
