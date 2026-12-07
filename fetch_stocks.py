@@ -277,7 +277,7 @@ def process():
     note = (
         f"Checked {checked} of the session's largest decliners. "
         f"Found {len(selected)} stocks in the $50M–$300M market-cap range. "
-        f"Free data-plan request limits may prevent a full list of 20."
+        f"Free data-plan request limits may prevent a full list of {TARGET_COUNT}."
     )
 
     output = {
@@ -299,7 +299,7 @@ def process():
         encoding="utf-8"
     )
     update_screening_history(
-    session_date, previous_date, selected
+        session_date, previous_date, selected
     )    
 
 if __name__=="__main__":
