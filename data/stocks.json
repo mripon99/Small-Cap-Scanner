@@ -2,7 +2,7 @@
   "provider": "Massive (Stocks Basic)",
   "session_date": "2026-12-04",
   "comparison_session": "2026-12-03",
-  "updated_at": "2026-12-07 20:32 UTC",
+  "updated_at": "2026-12-07 22:07 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
@@ -129,8 +129,132 @@
           "price": 9.96
         }
       ]
+    },
+    {
+      "ticker": "CURV",
+      "name": "Torrid Holdings Inc.",
+      "close": 1.62,
+      "change_pct": -29.5652,
+      "market_cap": 161670688,
+      "macd": {
+        "macd": -0.048118,
+        "signal": -0.01605,
+        "latest_histogram": -0.032067,
+        "histogram": [
+          {
+            "date": "2026-11-30",
+            "value": 0.012653
+          },
+          {
+            "date": "2026-12-01",
+            "value": 0.015407
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.015827
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0.01345
+          },
+          {
+            "date": "2026-12-04",
+            "value": -0.032067
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-07-29",
+          "price": 2.855
+        },
+        {
+          "date": "2026-09-04",
+          "price": 2.85
+        },
+        {
+          "date": "2026-11-04",
+          "price": 2.8
+        }
+      ],
+      "lows": [
+        {
+          "date": "2025-12-15",
+          "price": 0.9394
+        },
+        {
+          "date": "2025-12-16",
+          "price": 0.95
+        },
+        {
+          "date": "2025-12-30",
+          "price": 0.9559
+        }
+      ]
+    },
+    {
+      "ticker": "JLHL",
+      "name": "Julong Holding Limited Class A Ordinary Shares",
+      "close": 4.227,
+      "change_pct": -25.972,
+      "market_cap": 103344367,
+      "macd": {
+        "macd": -0.083294,
+        "signal": -0.086222,
+        "latest_histogram": 0.002927,
+        "histogram": [
+          {
+            "date": "2026-11-30",
+            "value": -0.001824
+          },
+          {
+            "date": "2026-12-01",
+            "value": 0.026286
+          },
+          {
+            "date": "2026-12-02",
+            "value": 0.055123
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0.083416
+          },
+          {
+            "date": "2026-12-04",
+            "value": 0.002927
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-06-08",
+          "price": 57.95
+        },
+        {
+          "date": "2026-06-09",
+          "price": 51.69
+        },
+        {
+          "date": "2026-06-05",
+          "price": 51.17
+        }
+      ],
+      "lows": [
+        {
+          "date": "2025-12-18",
+          "price": 2.7
+        },
+        {
+          "date": "2026-07-08",
+          "price": 3.06
+        },
+        {
+          "date": "2025-12-17",
+          "price": 3.12
+        }
+      ]
     }
   ],
-  "note": "Checked 30 of the session's largest decliners. Found 2 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 20.",
+  "note": "Checked 100 of the session's largest decliners. Found 4 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
   "scan_complete": false
 }
