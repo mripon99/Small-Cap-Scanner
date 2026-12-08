@@ -137,6 +137,342 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-07",
+      "comparison_session": "2026-12-04",
+      "stocks": [
+        {
+          "ticker": "VGAS",
+          "name": "Verde Clean Fuels, Inc. Class A Common Stock",
+          "change_pct": -29.0566,
+          "market_cap": 58431496,
+          "macd": {
+            "macd": 0.322933,
+            "signal": 0.158725,
+            "latest_histogram": 0.164208,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.00727
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.141261
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.202405
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.216776
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.164208
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "EXFY",
+          "name": "Expensify, Inc. Class A Common Stock",
+          "change_pct": -27.6471,
+          "market_cap": 157069016,
+          "macd": {
+            "macd": -0.155715,
+            "signal": -0.165839,
+            "latest_histogram": 0.010124,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.019676
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.032089
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.039264
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.040139
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.010124
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "UP",
+          "name": "Wheels Up Experience Inc.",
+          "change_pct": -25.3623,
+          "market_cap": 50213566,
+          "macd": {
+            "macd": -0.463403,
+            "signal": -0.444604,
+            "latest_histogram": -0.018799,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": -0.034603
+              },
+              {
+                "date": "2026-12-02",
+                "value": -0.025164
+              },
+              {
+                "date": "2026-12-03",
+                "value": -0.023566
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.009682
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.018799
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AUC",
+          "name": "ATIF Holdings Limited Ordinary Shares",
+          "change_pct": -25.0725,
+          "market_cap": 152685808,
+          "macd": {
+            "macd": -0.202629,
+            "signal": -0.024391,
+            "latest_histogram": -0.178238,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.091489
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.055186
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.037033
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.028226
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.178238
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MVST",
+          "name": "Microvast Holdings, Inc. Common Stock",
+          "change_pct": -24.4931,
+          "market_cap": 167138975,
+          "macd": {
+            "macd": -0.032568,
+            "signal": -0.059151,
+            "latest_histogram": 0.026583,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.009135
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.014571
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.025063
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.030791
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.026583
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CAN",
+          "name": "Canaan Inc. American Depositary Shares",
+          "change_pct": -23.2283,
+          "market_cap": 75743244,
+          "macd": {
+            "macd": -0.753573,
+            "signal": -0.756894,
+            "latest_histogram": 0.003321,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.06456
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.082171
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.075198
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.051575
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.003321
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CYPH",
+          "name": "Cypherpunk Technologies Inc. Common Stock",
+          "change_pct": -23.1959,
+          "market_cap": 289140690,
+          "macd": {
+            "macd": -0.209197,
+            "signal": -0.24431,
+            "latest_histogram": 0.035114,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.007993
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.020843
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.048224
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.058278
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.035114
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "STAK",
+          "name": "STAK Inc. Class A Ordinary Shares",
+          "change_pct": -23.1061,
+          "market_cap": 50715321,
+          "macd": {
+            "macd": 0.176241,
+            "signal": 0.211109,
+            "latest_histogram": -0.034868,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": 0.025087
+              },
+              {
+                "date": "2026-12-02",
+                "value": 0.014618
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.007872
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.006986
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.034868
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CHPT",
+          "name": "ChargePoint Holdings, Inc.",
+          "change_pct": -20.6383,
+          "market_cap": 279518522,
+          "macd": {
+            "macd": -0.334601,
+            "signal": -0.097453,
+            "latest_histogram": -0.237147,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": -0.24226
+              },
+              {
+                "date": "2026-12-02",
+                "value": -0.228448
+              },
+              {
+                "date": "2026-12-03",
+                "value": -0.235185
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.165844
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.237147
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BVC",
+          "name": "BitVentures Limited Ordinary Shares",
+          "change_pct": -20.0756,
+          "market_cap": 68470569,
+          "macd": {
+            "macd": -1.53817,
+            "signal": -1.011539,
+            "latest_histogram": -0.526631,
+            "histogram": [
+              {
+                "date": "2026-12-01",
+                "value": -0.466941
+              },
+              {
+                "date": "2026-12-02",
+                "value": -0.39385
+              },
+              {
+                "date": "2026-12-03",
+                "value": -0.377677
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.424288
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.526631
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
