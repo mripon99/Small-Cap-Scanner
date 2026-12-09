@@ -473,6 +473,276 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-08",
+      "comparison_session": "2026-12-07",
+      "stocks": [
+        {
+          "ticker": "IMUX",
+          "name": "Immunic, Inc. Common Stock",
+          "change_pct": -85.974,
+          "market_cap": 122282329,
+          "macd": {
+            "macd": -0.352584,
+            "signal": 0.083914,
+            "latest_histogram": -0.436498,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.319867
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.279683
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.220253
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.079896
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.436498
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "FVN",
+          "name": "Future Vision II Acquisition Corporation Ordinary shares",
+          "change_pct": -57.8059,
+          "market_cap": 178792800,
+          "macd": {
+            "macd": 1.263569,
+            "signal": 1.246959,
+            "latest_histogram": 0.01661,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.170256
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.294663
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.304743
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.69441
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.01661
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CAN",
+          "name": "Canaan Inc. American Depositary Shares",
+          "change_pct": -38.4615,
+          "market_cap": 58149341,
+          "macd": {
+            "macd": -0.84197,
+            "signal": -0.773909,
+            "latest_histogram": -0.068061,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.082171
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.075198
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.051575
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.003321
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.068061
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "GNLX",
+          "name": "Genelux Corporation Common Stock",
+          "change_pct": -37.3984,
+          "market_cap": 117171893,
+          "macd": {
+            "macd": 0.015253,
+            "signal": 0.024857,
+            "latest_histogram": -0.009603,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.06498
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.060335
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.06162
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.055883
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.009603
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "QXL",
+          "name": "Quantum X Labs Inc. Common Stock",
+          "change_pct": -29.385,
+          "market_cap": 97132793,
+          "macd": {
+            "macd": -0.004565,
+            "signal": -0.219193,
+            "latest_histogram": 0.214628,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": -0.056857
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.095262
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.228824
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.278137
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.214628
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "FBYD",
+          "name": "Falcon's Beyond Global, Inc. Class A Common Stock",
+          "change_pct": -28.8848,
+          "market_cap": 269270284,
+          "macd": {
+            "macd": -0.602931,
+            "signal": -0.742034,
+            "latest_histogram": 0.139104,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.01519
+              },
+              {
+                "date": "2026-12-03",
+                "value": 0.050762
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.145288
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.205745
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.139104
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NKLR",
+          "name": "Terra Innovatum Global N.V. Ordinary shares",
+          "change_pct": -25.1572,
+          "market_cap": 175788882,
+          "macd": {
+            "macd": -0.284229,
+            "signal": -0.248031,
+            "latest_histogram": -0.036199,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": -0.002643
+              },
+              {
+                "date": "2026-12-03",
+                "value": -0.014341
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.020742
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.01642
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.036199
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BVC",
+          "name": "BitVentures Limited Ordinary Shares",
+          "change_pct": -19.3786,
+          "market_cap": 54724699,
+          "macd": {
+            "macd": -1.803681,
+            "signal": -1.169968,
+            "latest_histogram": -0.633714,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": -0.39385
+              },
+              {
+                "date": "2026-12-03",
+                "value": -0.377677
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.424288
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.526631
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.633714
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
