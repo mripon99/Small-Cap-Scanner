@@ -743,6 +743,375 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-09",
+      "comparison_session": "2026-12-08",
+      "stocks": [
+        {
+          "ticker": "CURR",
+          "name": "Currenc Group Inc. Ordinary Shares",
+          "change_pct": -62.935,
+          "market_cap": 276213437,
+          "macd": {
+            "macd": -0.054896,
+            "signal": -0.039716,
+            "latest_histogram": -0.015179,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": 0.065588
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.077447
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.098813
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.092247
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.015179
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ENRD",
+          "name": "Einride AB American Depositary Shares",
+          "change_pct": -45.5301,
+          "market_cap": 236654399,
+          "macd": {
+            "macd": -0.227416,
+            "signal": -0.207791,
+            "latest_histogram": -0.019625,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": 0.068611
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.057065
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.040237
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.033016
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.019625
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOBBW",
+          "name": "Mobilicom Limited Warrants",
+          "change_pct": -44.8916,
+          "market_cap": 171406629,
+          "macd": {
+            "macd": -0.225775,
+            "signal": -0.247593,
+            "latest_histogram": 0.021818,
+            "histogram": [
+              {
+                "date": "2026-12-02",
+                "value": 0.008569
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.012492
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.016689
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.021388
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.021818
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NSTR",
+          "name": "NorthStar Earth & Space Enterprises, Inc.",
+          "change_pct": -29.4309,
+          "market_cap": 50827110,
+          "macd": {
+            "macd": -0.51082,
+            "signal": -0.52696,
+            "latest_histogram": 0.01614,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": -0.001629
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.002348
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.009905
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.025794
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.01614
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "WNW",
+          "name": "Meiwu Technology Company Limited Ordinary Shares",
+          "change_pct": -28.5714,
+          "market_cap": 64509654,
+          "macd": {
+            "macd": 0.061527,
+            "signal": 0.058902,
+            "latest_histogram": 0.002625,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": 0.060385
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.070306
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.077731
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.061326
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.002625
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "GIBO",
+          "name": "GIBO Holdings Limited Class A Ordinary Shares",
+          "change_pct": -27.1648,
+          "market_cap": 186496806,
+          "macd": {
+            "macd": -5.569759,
+            "signal": 0.113852,
+            "latest_histogram": -5.683611,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": -6.092393
+              },
+              {
+                "date": "2026-12-04",
+                "value": -5.836123
+              },
+              {
+                "date": "2026-12-07",
+                "value": -5.384785
+              },
+              {
+                "date": "2026-12-08",
+                "value": -4.956585
+              },
+              {
+                "date": "2026-12-09",
+                "value": -5.683611
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "JILL",
+          "name": "J.Jill, Inc. Common Stock",
+          "change_pct": -25.1807,
+          "market_cap": 267384956,
+          "macd": {
+            "macd": -1.575342,
+            "signal": -1.056951,
+            "latest_histogram": -0.518391,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": -0.155045
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.182326
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.253403
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.251899
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.518391
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RC",
+          "name": "Ready Capital Corporation",
+          "change_pct": -20.0,
+          "market_cap": 85994465,
+          "macd": {
+            "macd": -1.412868,
+            "signal": -1.391446,
+            "latest_histogram": -0.021422,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": -0.020694
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.013698
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.053129
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.001399
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.021422
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CIGL",
+          "name": "Concorde International Group Ltd Class A Ordinary Shares",
+          "change_pct": -18.0608,
+          "market_cap": 86639411,
+          "macd": {
+            "macd": 0.384998,
+            "signal": 0.31241,
+            "latest_histogram": 0.072588,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": 0.390535
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.408635
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.218206
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.173191
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.072588
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "EJH",
+          "name": "E-Home Household Service Holdings Limited Ordinary Shares",
+          "change_pct": -17.1765,
+          "market_cap": 76500214,
+          "macd": {
+            "macd": -0.052814,
+            "signal": -0.038738,
+            "latest_histogram": -0.014077,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": 0.019752
+              },
+              {
+                "date": "2026-12-04",
+                "value": 0.023523
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.011604
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.002577
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.014077
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RNTZ",
+          "name": "Rantizo Class A Ordinary Shares",
+          "change_pct": -15.5792,
+          "market_cap": 226563509,
+          "macd": {
+            "macd": -0.239939,
+            "signal": -0.240227,
+            "latest_histogram": 0.000288,
+            "histogram": [
+              {
+                "date": "2026-12-03",
+                "value": -0.060827
+              },
+              {
+                "date": "2026-12-04",
+                "value": -0.038608
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.034245
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.008871
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.000288
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
