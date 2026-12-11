@@ -1112,6 +1112,309 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-10",
+      "comparison_session": "2026-12-09",
+      "stocks": [
+        {
+          "ticker": "FAMI",
+          "name": "Farmmi, Inc. Class A Ordinary Shares",
+          "change_pct": -87.7778,
+          "market_cap": 84235388,
+          "macd": {
+            "macd": 0.158095,
+            "signal": 0.062974,
+            "latest_histogram": 0.095122,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.000917
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.000936
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.01863
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.148121
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.095122
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "LOVE",
+          "name": "The Lovesac Company Common Stock",
+          "change_pct": -50.256,
+          "market_cap": 169042635,
+          "macd": {
+            "macd": -1.341874,
+            "signal": -0.797744,
+            "latest_histogram": -0.544129,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": -0.194541
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.19209
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.185506
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.18455
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.544129
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ENRD",
+          "name": "Einride AB American Depositary Shares",
+          "change_pct": -44.7025,
+          "market_cap": 128905366,
+          "macd": {
+            "macd": -0.302155,
+            "signal": -0.226664,
+            "latest_histogram": -0.075491,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.057065
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.040237
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.033016
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.019625
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.075491
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "PLBY",
+          "name": "Playboy, Inc. Common Stock",
+          "change_pct": -38.8309,
+          "market_cap": 159508870,
+          "macd": {
+            "macd": -0.009043,
+            "signal": 0.020977,
+            "latest_histogram": -0.03002,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": -0.00203
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.000297
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.006489
+              },
+              {
+                "date": "2026-12-09",
+                "value": -8e-05
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.03002
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "PRQR",
+          "name": "ProQR Therapeutics N.V. Ordinary Shares",
+          "change_pct": -34.5289,
+          "market_cap": 171008824,
+          "macd": {
+            "macd": -0.071331,
+            "signal": -0.055243,
+            "latest_histogram": -0.016088,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.026432
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.020276
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.012046
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.011216
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.016088
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VYGR",
+          "name": "Voyager Therapeutics, Inc. Common Stock",
+          "change_pct": -34.0116,
+          "market_cap": 107034193,
+          "macd": {
+            "macd": -0.107445,
+            "signal": -0.084055,
+            "latest_histogram": -0.02339,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.040307
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.02154
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.00877
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.011895
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.02339
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ALIS",
+          "name": "Calisa Acquisition Corp Ordinary shares",
+          "change_pct": -25.8203,
+          "market_cap": 59076775,
+          "macd": {
+            "macd": -0.584303,
+            "signal": -0.3839,
+            "latest_histogram": -0.200403,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": -0.035787
+              },
+              {
+                "date": "2026-12-07",
+                "value": -0.027528
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.070548
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.083942
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.200403
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DLTH",
+          "name": "Duluth Holdings Inc. Class B Common Stock",
+          "change_pct": -23.5369,
+          "market_cap": 149359654,
+          "macd": {
+            "macd": -0.085371,
+            "signal": -0.033989,
+            "latest_histogram": -0.051382,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.04006
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.028105
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.015562
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.010932
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.051382
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NVA",
+          "name": "Nova Minerals Corp",
+          "change_pct": -20.1258,
+          "market_cap": 121458090,
+          "macd": {
+            "macd": -0.280022,
+            "signal": -0.389535,
+            "latest_histogram": 0.109513,
+            "histogram": [
+              {
+                "date": "2026-12-04",
+                "value": 0.038628
+              },
+              {
+                "date": "2026-12-07",
+                "value": 0.058408
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.086712
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.12761
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.109513
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
