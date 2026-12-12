@@ -1415,6 +1415,309 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-11",
+      "comparison_session": "2026-12-10",
+      "stocks": [
+        {
+          "ticker": "GMHS",
+          "name": "Gamehaus Holdings Inc. Class A Ordinary Shares",
+          "change_pct": -32.6866,
+          "market_cap": 56625258,
+          "macd": {
+            "macd": -0.035357,
+            "signal": -0.005496,
+            "latest_histogram": -0.029861,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": -0.021162
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.022863
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.023005
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.019237
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.029861
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CURR",
+          "name": "Currenc Group Inc. Ordinary Shares",
+          "change_pct": -30.72,
+          "market_cap": 84211414,
+          "macd": {
+            "macd": -0.248831,
+            "signal": -0.099875,
+            "latest_histogram": -0.148955,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.098813
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.092247
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.015179
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.09168
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.148955
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RGT",
+          "name": "Royce Global Trust, Inc.",
+          "change_pct": -25.6774,
+          "market_cap": 101724222,
+          "macd": {
+            "macd": -0.08191,
+            "signal": 0.119421,
+            "latest_histogram": -0.201331,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.074616
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.071878
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.074735
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.064187
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.201331
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ENRD",
+          "name": "Einride AB American Depositary Shares",
+          "change_pct": -25.66,
+          "market_cap": 71281446,
+          "macd": {
+            "macd": -0.367503,
+            "signal": -0.254832,
+            "latest_histogram": -0.112671,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.040237
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.033016
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.019625
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.075491
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.112671
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RENT",
+          "name": "Rent the Runway, Inc. Class A Common Stock",
+          "change_pct": -22.2857,
+          "market_cap": 66562930,
+          "macd": {
+            "macd": -0.166739,
+            "signal": -0.143326,
+            "latest_histogram": -0.023412,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": -0.041382
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.038487
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.029027
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.011415
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.023412
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "COOT",
+          "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+          "change_pct": -21.7036,
+          "market_cap": 207787012,
+          "macd": {
+            "macd": -0.035222,
+            "signal": -0.027351,
+            "latest_histogram": -0.00787,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.000537
+              },
+              {
+                "date": "2026-12-08",
+                "value": -0.001969
+              },
+              {
+                "date": "2026-12-09",
+                "value": -0.003323
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.004641
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.00787
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DWSN",
+          "name": "Dawson Geophysical Company New Common Stock",
+          "change_pct": -20.5882,
+          "market_cap": 63482066,
+          "macd": {
+            "macd": -0.008246,
+            "signal": -0.060429,
+            "latest_histogram": 0.052182,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.061151
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.079374
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.083856
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.083129
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.052182
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NKTX",
+          "name": "Nkarta, Inc. Common Stock",
+          "change_pct": -18.1102,
+          "market_cap": 91064593,
+          "macd": {
+            "macd": -0.092315,
+            "signal": -0.115944,
+            "latest_histogram": 0.023629,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.058412
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.052715
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.054739
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.045419
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.023629
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MVST",
+          "name": "Microvast Holdings, Inc. Common Stock",
+          "change_pct": -17.9805,
+          "market_cap": 118229643,
+          "macd": {
+            "macd": -0.035328,
+            "signal": -0.04441,
+            "latest_histogram": 0.009082,
+            "histogram": [
+              {
+                "date": "2026-12-07",
+                "value": 0.026583
+              },
+              {
+                "date": "2026-12-08",
+                "value": 0.020373
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.015574
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.013936
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.009082
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
