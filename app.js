@@ -94,8 +94,7 @@ if(sortKey){
  <span>${Number(history.consecutive_appearances||0)} consecutive</span>
  </div>
  </td>
- <td class="price">${money(s.close)}</td><td class="right negative">${pctFmt(s.change_pct)}</td><td class="cap">${capFmt(s.market_cap)}</td><td>${sparkline(s.macd?.histogram?.map(x=>x.value)||[])}</td><td><button class="expand-btn" aria-expanded="false">Details +</button></td></tr>`).join("");
- document.getElementById("empty").hidden=visible.length!==0;
+ <td class="price">${money(s.close)}</td><td class="right negative">${pctFmt(s.change_pct)}</td><td class="cap">${capFmt(s.market_cap)}</td><td>${sparkline(s.macd?.histogram?.map(x=>x.value)||[])}</td><td><button class="expand-btn" aria-expanded="false">Details +</button></td></tr>`;}).join(""); document.getElementById("empty").hidden=visible.length!==0;
  body.querySelectorAll(".expand-btn").forEach(btn=>btn.addEventListener("click",()=>{
    const row=btn.closest("tr"),ticker=row.dataset.ticker,open=btn.getAttribute("aria-expanded")==="true";
    const next=row.nextElementSibling;
