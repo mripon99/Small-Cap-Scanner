@@ -1421,34 +1421,34 @@
       "comparison_session": "2026-12-10",
       "stocks": [
         {
-          "ticker": "GMHS",
-          "name": "Gamehaus Holdings Inc. Class A Ordinary Shares",
-          "change_pct": -32.6866,
-          "market_cap": 56625258,
+          "ticker": "OPTU",
+          "name": "Optimum Communications, Inc.",
+          "change_pct": -34.3084,
+          "market_cap": 202158727,
           "macd": {
-            "macd": -0.035357,
-            "signal": -0.005496,
-            "latest_histogram": -0.029861,
+            "macd": -0.007342,
+            "signal": -0.010862,
+            "latest_histogram": 0.00352,
             "histogram": [
               {
                 "date": "2026-12-07",
-                "value": -0.021162
+                "value": 0.018343
               },
               {
                 "date": "2026-12-08",
-                "value": -0.022863
+                "value": 0.013828
               },
               {
                 "date": "2026-12-09",
-                "value": -0.023005
+                "value": 0.01773
               },
               {
                 "date": "2026-12-10",
-                "value": -0.019237
+                "value": 0.020447
               },
               {
                 "date": "2026-12-11",
-                "value": -0.029861
+                "value": 0.00352
               }
             ]
           }
@@ -1457,7 +1457,7 @@
           "ticker": "CURR",
           "name": "Currenc Group Inc. Ordinary Shares",
           "change_pct": -30.72,
-          "market_cap": 84211414,
+          "market_cap": 58341667,
           "macd": {
             "macd": -0.248831,
             "signal": -0.099875,
@@ -1490,7 +1490,7 @@
           "ticker": "RGT",
           "name": "Royce Global Trust, Inc.",
           "change_pct": -25.6774,
-          "market_cap": 101724222,
+          "market_cap": 75604067,
           "macd": {
             "macd": -0.08191,
             "signal": 0.119421,
@@ -1523,7 +1523,7 @@
           "ticker": "ENRD",
           "name": "Einride AB American Depositary Shares",
           "change_pct": -25.66,
-          "market_cap": 71281446,
+          "market_cap": 52990627,
           "macd": {
             "macd": -0.367503,
             "signal": -0.254832,
@@ -1556,7 +1556,7 @@
           "ticker": "RENT",
           "name": "Rent the Runway, Inc. Class A Common Stock",
           "change_pct": -22.2857,
-          "market_cap": 66562930,
+          "market_cap": 51728906,
           "macd": {
             "macd": -0.166739,
             "signal": -0.143326,
@@ -1589,7 +1589,7 @@
           "ticker": "COOT",
           "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
           "change_pct": -21.7036,
-          "market_cap": 207787012,
+          "market_cap": 162689831,
           "macd": {
             "macd": -0.035222,
             "signal": -0.027351,
@@ -1622,7 +1622,7 @@
           "ticker": "DWSN",
           "name": "Dawson Geophysical Company New Common Stock",
           "change_pct": -20.5882,
-          "market_cap": 63482066,
+          "market_cap": 50412229,
           "macd": {
             "macd": -0.008246,
             "signal": -0.060429,
@@ -1655,7 +1655,7 @@
           "ticker": "NKTX",
           "name": "Nkarta, Inc. Common Stock",
           "change_pct": -18.1102,
-          "market_cap": 91064593,
+          "market_cap": 74572580,
           "macd": {
             "macd": -0.092315,
             "signal": -0.115944,
@@ -1688,7 +1688,7 @@
           "ticker": "MVST",
           "name": "Microvast Holdings, Inc. Common Stock",
           "change_pct": -17.9805,
-          "market_cap": 118229643,
+          "market_cap": 96971414,
           "macd": {
             "macd": -0.035328,
             "signal": -0.04441,

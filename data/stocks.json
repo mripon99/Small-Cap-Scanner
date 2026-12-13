@@ -2,69 +2,69 @@
   "provider": "Massive (Stocks Basic)",
   "session_date": "2026-12-11",
   "comparison_session": "2026-12-10",
-  "updated_at": "2026-12-12 04:46 UTC",
+  "updated_at": "2026-12-13 15:49 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
     {
-      "ticker": "GMHS",
-      "name": "Gamehaus Holdings Inc. Class A Ordinary Shares",
-      "close": 0.451,
-      "change_pct": -32.6866,
-      "market_cap": 56625258,
+      "ticker": "OPTU",
+      "name": "Optimum Communications, Inc.",
+      "close": 0.53,
+      "change_pct": -34.3084,
+      "market_cap": 202158727,
       "macd": {
-        "macd": -0.035357,
-        "signal": -0.005496,
-        "latest_histogram": -0.029861,
+        "macd": -0.007342,
+        "signal": -0.010862,
+        "latest_histogram": 0.00352,
         "histogram": [
           {
             "date": "2026-12-07",
-            "value": -0.021162
+            "value": 0.018343
           },
           {
             "date": "2026-12-08",
-            "value": -0.022863
+            "value": 0.013828
           },
           {
             "date": "2026-12-09",
-            "value": -0.023005
+            "value": 0.01773
           },
           {
             "date": "2026-12-10",
-            "value": -0.019237
+            "value": 0.020447
           },
           {
             "date": "2026-12-11",
-            "value": -0.029861
+            "value": 0.00352
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-06-08",
-          "price": 1.49
+          "date": "2026-01-12",
+          "price": 2.02
         },
         {
-          "date": "2026-03-17",
-          "price": 1.115
+          "date": "2026-01-09",
+          "price": 1.98
         },
         {
-          "date": "2026-02-27",
-          "price": 1.11
+          "date": "2026-01-13",
+          "price": 1.98
         }
       ],
       "lows": [
         {
-          "date": "2026-12-10",
-          "price": 0.4001
+          "date": "2026-10-22",
+          "price": 0.4786
         },
         {
           "date": "2026-12-11",
-          "price": 0.451
+          "price": 0.48
         },
         {
-          "date": "2026-10-08",
-          "price": 0.5491
+          "date": "2026-11-16",
+          "price": 0.4815
         }
       ],
       "history": {
@@ -78,7 +78,7 @@
       "name": "Currenc Group Inc. Ordinary Shares",
       "close": 0.5196,
       "change_pct": -30.72,
-      "market_cap": 84211414,
+      "market_cap": 58341667,
       "macd": {
         "macd": -0.248831,
         "signal": -0.099875,
@@ -145,7 +145,7 @@
       "name": "Royce Global Trust, Inc.",
       "close": 11.52,
       "change_pct": -25.6774,
-      "market_cap": 101724222,
+      "market_cap": 75604067,
       "macd": {
         "macd": -0.08191,
         "signal": 0.119421,
@@ -212,7 +212,7 @@
       "name": "Einride AB American Depositary Shares",
       "close": 0.3717,
       "change_pct": -25.66,
-      "market_cap": 71281446,
+      "market_cap": 52990627,
       "macd": {
         "macd": -0.367503,
         "signal": -0.254832,
@@ -279,7 +279,7 @@
       "name": "Rent the Runway, Inc. Class A Common Stock",
       "close": 1.36,
       "change_pct": -22.2857,
-      "market_cap": 66562930,
+      "market_cap": 51728906,
       "macd": {
         "macd": -0.166739,
         "signal": -0.143326,
@@ -346,7 +346,7 @@
       "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
       "close": 0.1627,
       "change_pct": -21.7036,
-      "market_cap": 207787012,
+      "market_cap": 162689831,
       "macd": {
         "macd": -0.035222,
         "signal": -0.027351,
@@ -413,7 +413,7 @@
       "name": "Dawson Geophysical Company New Common Stock",
       "close": 1.62,
       "change_pct": -20.5882,
-      "market_cap": 63482066,
+      "market_cap": 50412229,
       "macd": {
         "macd": -0.008246,
         "signal": -0.060429,
@@ -480,7 +480,7 @@
       "name": "Nkarta, Inc. Common Stock",
       "close": 1.04,
       "change_pct": -18.1102,
-      "market_cap": 91064593,
+      "market_cap": 74572580,
       "macd": {
         "macd": -0.092315,
         "signal": -0.115944,
@@ -547,7 +547,7 @@
       "name": "Microvast Holdings, Inc. Common Stock",
       "close": 0.2518,
       "change_pct": -17.9805,
-      "market_cap": 118229643,
+      "market_cap": 96971414,
       "macd": {
         "macd": -0.035328,
         "signal": -0.04441,
