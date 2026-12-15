@@ -1,70 +1,70 @@
 {
   "provider": "Massive (Stocks Basic)",
-  "session_date": "2026-12-11",
-  "comparison_session": "2026-12-10",
-  "updated_at": "2026-12-15 00:50 UTC",
+  "session_date": "2026-12-14",
+  "comparison_session": "2026-12-11",
+  "updated_at": "2026-12-15 04:47 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
     {
-      "ticker": "OPTU",
-      "name": "Optimum Communications, Inc.",
-      "close": 0.53,
-      "change_pct": -34.3084,
-      "market_cap": 202158727,
+      "ticker": "CABA",
+      "name": "Cabaletta Bio, Inc. Common Stock",
+      "close": 0.2684,
+      "change_pct": -70.7784,
+      "market_cap": 198139180,
       "macd": {
-        "macd": -0.007342,
-        "signal": -0.010862,
-        "latest_histogram": 0.00352,
+        "macd": -0.176129,
+        "signal": -0.138875,
+        "latest_histogram": -0.037253,
         "histogram": [
           {
-            "date": "2026-12-07",
-            "value": 0.018343
-          },
-          {
             "date": "2026-12-08",
-            "value": 0.013828
+            "value": 0.01769
           },
           {
             "date": "2026-12-09",
-            "value": 0.01773
+            "value": 0.015564
           },
           {
             "date": "2026-12-10",
-            "value": 0.020447
+            "value": 0.009692
           },
           {
             "date": "2026-12-11",
-            "value": 0.00352
+            "value": 0.005798
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.037253
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-01-12",
-          "price": 2.02
+          "date": "2026-05-06",
+          "price": 4.23
         },
         {
-          "date": "2026-01-09",
-          "price": 1.98
+          "date": "2026-05-05",
+          "price": 4.16
         },
         {
-          "date": "2026-01-13",
-          "price": 1.98
+          "date": "2026-05-27",
+          "price": 4.08
         }
       ],
       "lows": [
         {
-          "date": "2026-10-22",
-          "price": 0.4786
+          "date": "2026-12-14",
+          "price": 0.2456
         },
         {
           "date": "2026-12-11",
-          "price": 0.48
+          "price": 0.9
         },
         {
-          "date": "2026-11-16",
-          "price": 0.4815
+          "date": "2026-11-20",
+          "price": 0.93
         }
       ],
       "history": {
@@ -74,221 +74,83 @@
       }
     },
     {
-      "ticker": "CURR",
-      "name": "Currenc Group Inc. Ordinary Shares",
-      "close": 0.5196,
-      "change_pct": -30.72,
-      "market_cap": 58341667,
+      "ticker": "LVWR",
+      "name": "LiveWire Group, Inc.",
+      "close": 0.3277,
+      "change_pct": -34.7341,
+      "market_cap": 103138193,
       "macd": {
-        "macd": -0.248831,
-        "signal": -0.099875,
-        "latest_histogram": -0.148955,
+        "macd": -0.001616,
+        "signal": 0.112427,
+        "latest_histogram": -0.114043,
         "histogram": [
           {
             "date": "2026-12-07",
-            "value": 0.098813
+            "value": 0.105244
           },
           {
             "date": "2026-12-08",
-            "value": 0.092247
+            "value": 0.068466
           },
           {
             "date": "2026-12-09",
-            "value": -0.015179
-          },
-          {
-            "date": "2026-12-10",
-            "value": -0.09168
+            "value": 0.027718
           },
           {
             "date": "2026-12-11",
-            "value": -0.148955
+            "value": -0.053517
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.114043
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-09-03",
-          "price": 5.08
+          "date": "2025-12-12",
+          "price": 5.13
         },
         {
-          "date": "2026-05-08",
-          "price": 4.725
-        },
-        {
-          "date": "2026-05-12",
-          "price": 4.62
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-11",
-          "price": 0.4301
-        },
-        {
-          "date": "2026-12-10",
-          "price": 0.735
-        },
-        {
-          "date": "2026-12-09",
-          "price": 0.88
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "RGT",
-      "name": "Royce Global Trust, Inc.",
-      "close": 11.52,
-      "change_pct": -25.6774,
-      "market_cap": 75604067,
-      "macd": {
-        "macd": -0.08191,
-        "signal": 0.119421,
-        "latest_histogram": -0.201331,
-        "histogram": [
-          {
-            "date": "2026-12-07",
-            "value": 0.074616
-          },
-          {
-            "date": "2026-12-08",
-            "value": 0.071878
-          },
-          {
-            "date": "2026-12-09",
-            "value": 0.074735
-          },
-          {
-            "date": "2026-12-10",
-            "value": 0.064187
-          },
-          {
-            "date": "2026-12-11",
-            "value": -0.201331
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-08-27",
-          "price": 15.79
-        },
-        {
-          "date": "2026-08-28",
-          "price": 15.79
-        },
-        {
-          "date": "2026-12-10",
-          "price": 15.78
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-11",
-          "price": 11.51
+          "date": "2025-12-15",
+          "price": 5.11
         },
         {
           "date": "2025-12-11",
-          "price": 12.68
+          "price": 5.07
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-11-13",
+          "price": 0.24
         },
         {
-          "date": "2025-12-10",
-          "price": 12.69
+          "date": "2026-11-17",
+          "price": 0.2723
+        },
+        {
+          "date": "2026-11-16",
+          "price": 0.2732
         }
       ],
       "history": {
         "appearances": 1,
         "consecutive_appearances": 1,
         "status": "New"
-      }
-    },
-    {
-      "ticker": "ENRD",
-      "name": "Einride AB American Depositary Shares",
-      "close": 0.3717,
-      "change_pct": -25.66,
-      "market_cap": 52990627,
-      "macd": {
-        "macd": -0.367503,
-        "signal": -0.254832,
-        "latest_histogram": -0.112671,
-        "histogram": [
-          {
-            "date": "2026-12-07",
-            "value": 0.040237
-          },
-          {
-            "date": "2026-12-08",
-            "value": 0.033016
-          },
-          {
-            "date": "2026-12-09",
-            "value": -0.019625
-          },
-          {
-            "date": "2026-12-10",
-            "value": -0.075491
-          },
-          {
-            "date": "2026-12-11",
-            "value": -0.112671
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-06-10",
-          "price": 34.0
-        },
-        {
-          "date": "2026-06-11",
-          "price": 15.0
-        },
-        {
-          "date": "2026-06-12",
-          "price": 11.9799
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-11",
-          "price": 0.31
-        },
-        {
-          "date": "2026-12-10",
-          "price": 0.49
-        },
-        {
-          "date": "2026-12-09",
-          "price": 0.8
-        }
-      ],
-      "history": {
-        "appearances": 3,
-        "consecutive_appearances": 3,
-        "status": "Continuing"
       }
     },
     {
       "ticker": "RENT",
       "name": "Rent the Runway, Inc. Class A Common Stock",
-      "close": 1.36,
-      "change_pct": -22.2857,
+      "close": 0.9,
+      "change_pct": -33.8235,
       "market_cap": 51728906,
       "macd": {
-        "macd": -0.166739,
-        "signal": -0.143326,
-        "latest_histogram": -0.023412,
+        "macd": -0.21552,
+        "signal": -0.157765,
+        "latest_histogram": -0.057755,
         "histogram": [
-          {
-            "date": "2026-12-07",
-            "value": -0.041382
-          },
           {
             "date": "2026-12-08",
             "value": -0.038487
@@ -304,6 +166,10 @@
           {
             "date": "2026-12-11",
             "value": -0.023412
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.057755
           }
         ]
       },
@@ -323,16 +189,83 @@
       ],
       "lows": [
         {
+          "date": "2026-12-14",
+          "price": 0.9
+        },
+        {
           "date": "2026-12-11",
           "price": 1.36
         },
         {
           "date": "2026-12-07",
           "price": 1.43
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 2,
+        "status": "Continuing"
+      }
+    },
+    {
+      "ticker": "TVGN",
+      "name": "Tevogen Inc. Common Stock",
+      "close": 2.77,
+      "change_pct": -33.253,
+      "market_cap": 285016783,
+      "macd": {
+        "macd": -0.51418,
+        "signal": -0.048246,
+        "latest_histogram": -0.465935,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.042741
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.162559
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.266893
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.345873
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.465935
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-09",
+          "price": 23.32
         },
         {
-          "date": "2026-12-08",
-          "price": 1.5
+          "date": "2025-12-10",
+          "price": 22.32
+        },
+        {
+          "date": "2025-12-11",
+          "price": 21.915
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-14",
+          "price": 2.735
+        },
+        {
+          "date": "2026-07-20",
+          "price": 3.6364
+        },
+        {
+          "date": "2026-07-21",
+          "price": 3.77
         }
       ],
       "history": {
@@ -342,64 +275,64 @@
       }
     },
     {
-      "ticker": "COOT",
-      "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
-      "close": 0.1627,
-      "change_pct": -21.7036,
-      "market_cap": 162689831,
+      "ticker": "DGNX",
+      "name": "Diginex Limited Ordinary Shares",
+      "close": 7.5,
+      "change_pct": -31.8182,
+      "market_cap": 55264154,
       "macd": {
-        "macd": -0.035222,
-        "signal": -0.027351,
-        "latest_histogram": -0.00787,
+        "macd": -0.614158,
+        "signal": -0.496482,
+        "latest_histogram": -0.117677,
         "histogram": [
           {
-            "date": "2026-12-07",
-            "value": 0.000537
-          },
-          {
             "date": "2026-12-08",
-            "value": -0.001969
+            "value": 0.066305
           },
           {
             "date": "2026-12-09",
-            "value": -0.003323
+            "value": 0.067831
           },
           {
             "date": "2026-12-10",
-            "value": -0.004641
+            "value": 0.076262
           },
           {
             "date": "2026-12-11",
-            "value": -0.00787
+            "value": 0.094785
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.117677
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-03-12",
-          "price": 1.0
+          "date": "2025-12-09",
+          "price": 896.0
         },
         {
-          "date": "2026-01-08",
-          "price": 0.8972
+          "date": "2025-12-10",
+          "price": 782.4
         },
         {
-          "date": "2026-01-07",
-          "price": 0.8854
+          "date": "2025-12-12",
+          "price": 708.0
         }
       ],
       "lows": [
         {
-          "date": "2026-12-11",
-          "price": 0.1627
+          "date": "2026-12-14",
+          "price": 7.09
         },
         {
-          "date": "2026-12-10",
-          "price": 0.1848
+          "date": "2026-06-23",
+          "price": 8.5
         },
         {
-          "date": "2026-12-09",
-          "price": 0.212
+          "date": "2026-06-25",
+          "price": 8.5
         }
       ],
       "history": {
@@ -409,198 +342,64 @@
       }
     },
     {
-      "ticker": "DWSN",
-      "name": "Dawson Geophysical Company New Common Stock",
-      "close": 1.62,
-      "change_pct": -20.5882,
-      "market_cap": 50412229,
+      "ticker": "MOBBW",
+      "name": "Mobilicom Limited Warrants",
+      "close": 0.08,
+      "change_pct": -30.131,
+      "market_cap": 151904481,
       "macd": {
-        "macd": -0.008246,
-        "signal": -0.060429,
-        "latest_histogram": 0.052182,
+        "macd": -0.197836,
+        "signal": -0.227219,
+        "latest_histogram": 0.029382,
         "histogram": [
           {
-            "date": "2026-12-07",
-            "value": 0.061151
-          },
-          {
             "date": "2026-12-08",
-            "value": 0.079374
+            "value": 0.021388
           },
           {
             "date": "2026-12-09",
-            "value": 0.083856
+            "value": 0.021818
           },
           {
             "date": "2026-12-10",
-            "value": 0.083129
+            "value": 0.023896
           },
           {
             "date": "2026-12-11",
-            "value": 0.052182
+            "value": 0.028217
+          },
+          {
+            "date": "2026-12-14",
+            "value": 0.029382
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-07-10",
-          "price": 7.85
+          "date": "2026-01-28",
+          "price": 4.93
         },
         {
-          "date": "2026-07-09",
-          "price": 7.6
+          "date": "2026-01-27",
+          "price": 4.72
         },
         {
-          "date": "2026-07-13",
-          "price": 7.45
+          "date": "2026-01-22",
+          "price": 4.5
         }
       ],
       "lows": [
         {
-          "date": "2026-12-11",
-          "price": 1.45
-        },
-        {
-          "date": "2026-11-24",
-          "price": 1.47
+          "date": "2026-11-20",
+          "price": 0.0316
         },
         {
           "date": "2026-11-23",
-          "price": 1.48
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "NKTX",
-      "name": "Nkarta, Inc. Common Stock",
-      "close": 1.04,
-      "change_pct": -18.1102,
-      "market_cap": 74572580,
-      "macd": {
-        "macd": -0.092315,
-        "signal": -0.115944,
-        "latest_histogram": 0.023629,
-        "histogram": [
-          {
-            "date": "2026-12-07",
-            "value": 0.058412
-          },
-          {
-            "date": "2026-12-08",
-            "value": 0.052715
-          },
-          {
-            "date": "2026-12-09",
-            "value": 0.054739
-          },
-          {
-            "date": "2026-12-10",
-            "value": 0.045419
-          },
-          {
-            "date": "2026-12-11",
-            "value": 0.023629
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-07-09",
-          "price": 3.72
-        },
-        {
-          "date": "2026-07-08",
-          "price": 3.68
-        },
-        {
-          "date": "2026-04-21",
-          "price": 3.65
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-11-30",
-          "price": 1.04
-        },
-        {
-          "date": "2026-12-11",
-          "price": 1.04
+          "price": 0.0416
         },
         {
           "date": "2026-11-25",
-          "price": 1.08
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "MVST",
-      "name": "Microvast Holdings, Inc. Common Stock",
-      "close": 0.2518,
-      "change_pct": -17.9805,
-      "market_cap": 96971414,
-      "macd": {
-        "macd": -0.035328,
-        "signal": -0.04441,
-        "latest_histogram": 0.009082,
-        "histogram": [
-          {
-            "date": "2026-12-07",
-            "value": 0.026583
-          },
-          {
-            "date": "2026-12-08",
-            "value": 0.020373
-          },
-          {
-            "date": "2026-12-09",
-            "value": 0.015574
-          },
-          {
-            "date": "2026-12-10",
-            "value": 0.013936
-          },
-          {
-            "date": "2026-12-11",
-            "value": 0.009082
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-08",
-          "price": 3.8799
-        },
-        {
-          "date": "2026-01-09",
-          "price": 3.74
-        },
-        {
-          "date": "2026-01-08",
-          "price": 3.63
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-11-10",
-          "price": 0.2001
-        },
-        {
-          "date": "2026-11-24",
-          "price": 0.2001
-        },
-        {
-          "date": "2026-11-17",
-          "price": 0.2011
+          "price": 0.0661
         }
       ],
       "history": {
@@ -608,8 +407,745 @@
         "consecutive_appearances": 1,
         "status": "Returning"
       }
+    },
+    {
+      "ticker": "BTQ",
+      "name": "BTQ Technologies Corp. Common Stock",
+      "close": 1.36,
+      "change_pct": -28.6089,
+      "market_cap": 285742803,
+      "macd": {
+        "macd": 0.032873,
+        "signal": 0.03623,
+        "latest_histogram": -0.003357,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 0.152257
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.121867
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.097726
+          },
+          {
+            "date": "2026-12-11",
+            "value": 0.059081
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.003357
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-09",
+          "price": 7.22
+        },
+        {
+          "date": "2025-12-17",
+          "price": 7.07
+        },
+        {
+          "date": "2025-12-16",
+          "price": 7.0599
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-11-20",
+          "price": 1.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 1.05
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "YSXT",
+      "name": "YSX Tech. Co., Ltd Class A Ordinary Shares",
+      "close": 2.19,
+      "change_pct": -26.0135,
+      "market_cap": 94372200,
+      "macd": {
+        "macd": 0.23412,
+        "signal": 0.081631,
+        "latest_histogram": 0.152489,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.022325
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.061264
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.09708
+          },
+          {
+            "date": "2026-12-11",
+            "value": 0.166971
+          },
+          {
+            "date": "2026-12-14",
+            "value": 0.152489
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-12-11",
+          "price": 14.94
+        },
+        {
+          "date": "2026-12-10",
+          "price": 4.6
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3.6
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-09",
+          "price": 0.4371
+        },
+        {
+          "date": "2026-07-13",
+          "price": 0.5021
+        },
+        {
+          "date": "2026-12-10",
+          "price": 0.5599
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "DMRC",
+      "name": "Digimarc Corporation Common Stock",
+      "close": 3.72,
+      "change_pct": -24.0816,
+      "market_cap": 135672087,
+      "macd": {
+        "macd": -0.614252,
+        "signal": -0.44726,
+        "latest_histogram": -0.166991,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.046498
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.062081
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.094053
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.09803
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.166991
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-06-02",
+          "price": 17.4699
+        },
+        {
+          "date": "2026-06-01",
+          "price": 16.74
+        },
+        {
+          "date": "2026-06-04",
+          "price": 15.655
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-14",
+          "price": 3.68
+        },
+        {
+          "date": "2026-03-03",
+          "price": 4.07
+        },
+        {
+          "date": "2026-03-02",
+          "price": 4.105
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "ENRD",
+      "name": "Einride AB American Depositary Shares",
+      "close": 0.288,
+      "change_pct": -22.5182,
+      "market_cap": 52990627,
+      "macd": {
+        "macd": -0.42119,
+        "signal": -0.288103,
+        "latest_histogram": -0.133086,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 0.033016
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.019625
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.075491
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.112671
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.133086
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-06-10",
+          "price": 34.0
+        },
+        {
+          "date": "2026-06-11",
+          "price": 15.0
+        },
+        {
+          "date": "2026-06-12",
+          "price": 11.9799
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-14",
+          "price": 0.266
+        },
+        {
+          "date": "2026-12-11",
+          "price": 0.31
+        },
+        {
+          "date": "2026-12-10",
+          "price": 0.49
+        }
+      ],
+      "history": {
+        "appearances": 4,
+        "consecutive_appearances": 4,
+        "status": "Continuing"
+      }
+    },
+    {
+      "ticker": "AIIO",
+      "name": "Robo.ai Inc. Class B Ordinary Shares",
+      "close": 8.28,
+      "change_pct": -22.1072,
+      "market_cap": 100319052,
+      "macd": {
+        "macd": -1.101463,
+        "signal": -1.80697,
+        "latest_histogram": 0.705507,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 1.18197
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.976432
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.771585
+          },
+          {
+            "date": "2026-12-11",
+            "value": 0.839079
+          },
+          {
+            "date": "2026-12-14",
+            "value": 0.705507
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-09",
+          "price": 322.05
+        },
+        {
+          "date": "2025-12-10",
+          "price": 314.0
+        },
+        {
+          "date": "2025-12-11",
+          "price": 305.0
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-11-18",
+          "price": 4.2319
+        },
+        {
+          "date": "2026-11-19",
+          "price": 4.4
+        },
+        {
+          "date": "2026-11-16",
+          "price": 4.5
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "AUC",
+      "name": "ATIF Holdings Limited Ordinary Shares",
+      "close": 4.73,
+      "change_pct": -19.5578,
+      "market_cap": 130114863,
+      "macd": {
+        "macd": -0.73217,
+        "signal": -0.445516,
+        "latest_histogram": -0.286654,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.290139
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.39077
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.414353
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.302587
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.286654
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-10-09",
+          "price": 9.4
+        },
+        {
+          "date": "2026-09-18",
+          "price": 9.33
+        },
+        {
+          "date": "2026-09-21",
+          "price": 9.33
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-10",
+          "price": 3.22
+        },
+        {
+          "date": "2026-12-09",
+          "price": 3.67
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4.29
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 1,
+        "status": "Returning"
+      }
+    },
+    {
+      "ticker": "CNCK",
+      "name": "Coincheck Group N.V. Ordinary Shares",
+      "close": 0.92,
+      "change_pct": -19.2982,
+      "market_cap": 218649689,
+      "macd": {
+        "macd": -0.022948,
+        "signal": -0.049563,
+        "latest_histogram": 0.026615,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 0.055954
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.048999
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.040218
+          },
+          {
+            "date": "2026-12-11",
+            "value": 0.041509
+          },
+          {
+            "date": "2026-12-14",
+            "value": 0.026615
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-10",
+          "price": 5.39
+        },
+        {
+          "date": "2025-12-11",
+          "price": 4.98
+        },
+        {
+          "date": "2025-12-12",
+          "price": 4.7499
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-11-25",
+          "price": 0.6703
+        },
+        {
+          "date": "2026-11-24",
+          "price": 0.68
+        },
+        {
+          "date": "2026-11-23",
+          "price": 0.7
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "WTF",
+      "name": "Waton Financial Limited Ordinary Shares",
+      "close": 0.9708,
+      "change_pct": -19.1,
+      "market_cap": 57884966,
+      "macd": {
+        "macd": -0.294103,
+        "signal": -0.263722,
+        "latest_histogram": -0.030381,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.085582
+          },
+          {
+            "date": "2026-12-09",
+            "value": -0.079688
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.059953
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.035358
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.030381
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-02-27",
+          "price": 5.1
+        },
+        {
+          "date": "2026-03-02",
+          "price": 5.08
+        },
+        {
+          "date": "2026-02-26",
+          "price": 5.05
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-04",
+          "price": 0.4236
+        },
+        {
+          "date": "2026-12-08",
+          "price": 0.8086
+        },
+        {
+          "date": "2026-12-07",
+          "price": 0.8275
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "CIGL",
+      "name": "Concorde International Group Ltd Class A Ordinary Shares",
+      "close": 4.07,
+      "change_pct": -18.7625,
+      "market_cap": 82521569,
+      "macd": {
+        "macd": 0.250064,
+        "signal": 0.307504,
+        "latest_histogram": -0.057441,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 0.173193
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.07259
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.024578
+          },
+          {
+            "date": "2026-12-11",
+            "value": 0.013267
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.057441
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-02-04",
+          "price": 56.409
+        },
+        {
+          "date": "2026-02-03",
+          "price": 43.5
+        },
+        {
+          "date": "2026-01-12",
+          "price": 42.75
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-11-09",
+          "price": 2.328
+        },
+        {
+          "date": "2026-11-05",
+          "price": 2.553
+        },
+        {
+          "date": "2026-11-19",
+          "price": 2.613
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 1,
+        "status": "Returning"
+      }
+    },
+    {
+      "ticker": "VENU",
+      "name": "Venu Holding Corporation",
+      "close": 0.7789,
+      "change_pct": -18.4398,
+      "market_cap": 54038296,
+      "macd": {
+        "macd": -0.069382,
+        "signal": -0.036164,
+        "latest_histogram": -0.033218,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": 0.009058
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.003025
+          },
+          {
+            "date": "2026-12-10",
+            "value": -0.003256
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.015418
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.033218
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-12",
+          "price": 10.29
+        },
+        {
+          "date": "2025-12-15",
+          "price": 10.0
+        },
+        {
+          "date": "2025-12-09",
+          "price": 9.83
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-14",
+          "price": 0.7501
+        },
+        {
+          "date": "2026-11-20",
+          "price": 0.9195
+        },
+        {
+          "date": "2026-12-11",
+          "price": 0.955
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "XHG",
+      "name": "XChange TEC.INC American Depositary Shares",
+      "close": 2.11,
+      "change_pct": -17.5781,
+      "market_cap": 131962691,
+      "macd": {
+        "macd": 0.017565,
+        "signal": 0.128078,
+        "latest_histogram": -0.110513,
+        "histogram": [
+          {
+            "date": "2026-12-08",
+            "value": -0.034571
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.265116
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.117531
+          },
+          {
+            "date": "2026-12-11",
+            "value": -0.004262
+          },
+          {
+            "date": "2026-12-14",
+            "value": -0.110513
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-12-09",
+          "price": 10.59
+        },
+        {
+          "date": "2026-12-10",
+          "price": 9.8
+        },
+        {
+          "date": "2026-08-13",
+          "price": 7.23
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-02-20",
+          "price": 0.6501
+        },
+        {
+          "date": "2026-02-23",
+          "price": 0.7202
+        },
+        {
+          "date": "2026-03-04",
+          "price": 0.7423
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
     }
   ],
-  "note": "Checked 100 of the session's largest decliners. Found 9 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
+  "note": "Checked 100 of the session's largest decliners. Found 17 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
   "scan_complete": false
 }
