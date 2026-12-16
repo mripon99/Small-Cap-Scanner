@@ -2285,6 +2285,375 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-15",
+      "comparison_session": "2026-12-14",
+      "stocks": [
+        {
+          "ticker": "COOT",
+          "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+          "change_pct": -80.8405,
+          "market_cap": 162689831,
+          "macd": {
+            "macd": -0.053531,
+            "signal": -0.034718,
+            "latest_histogram": -0.018813,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.003323
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.004641
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.00787
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.010656
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.018813
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "LVWR",
+          "name": "LiveWire Group, Inc.",
+          "change_pct": -41.0742,
+          "market_cap": 103138193,
+          "macd": {
+            "macd": -0.082092,
+            "signal": 0.073523,
+            "latest_histogram": -0.155615,
+            "histogram": [
+              {
+                "date": "2026-12-08",
+                "value": 0.068466
+              },
+              {
+                "date": "2026-12-09",
+                "value": 0.027718
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.053517
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.114043
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.155615
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TVGN",
+          "name": "Tevogen Inc. Common Stock",
+          "change_pct": -37.1841,
+          "market_cap": 285016783,
+          "macd": {
+            "macd": -0.775814,
+            "signal": -0.193759,
+            "latest_histogram": -0.582055,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.162559
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.266893
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.345873
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.465935
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.582055
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "YSXT",
+          "name": "YSX Tech. Co., Ltd Class A Ordinary Shares",
+          "change_pct": -36.0731,
+          "market_cap": 94372200,
+          "macd": {
+            "macd": 0.186953,
+            "signal": 0.102695,
+            "latest_histogram": 0.084257,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.061264
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.09708
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.166971
+              },
+              {
+                "date": "2026-12-14",
+                "value": 0.152489
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.084257
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "WTF",
+          "name": "Waton Financial Limited Ordinary Shares",
+          "change_pct": -33.7454,
+          "market_cap": 57884966,
+          "macd": {
+            "macd": -0.318936,
+            "signal": -0.274765,
+            "latest_histogram": -0.044171,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.079688
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.059953
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.035358
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.030381
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.044171
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DGNX",
+          "name": "Diginex Limited Ordinary Shares",
+          "change_pct": -29.6,
+          "market_cap": 55264154,
+          "macd": {
+            "macd": -0.973761,
+            "signal": -0.591937,
+            "latest_histogram": -0.381824,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": 0.067831
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.076261
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.094785
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.117677
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.381824
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AUC",
+          "name": "ATIF Holdings Limited Ordinary Shares",
+          "change_pct": -28.9641,
+          "market_cap": 130114863,
+          "macd": {
+            "macd": -0.876777,
+            "signal": -0.531769,
+            "latest_histogram": -0.345009,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.39077
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.414353
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.302587
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.286654
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.345009
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ANVS",
+          "name": "Annovis Bio, Inc.",
+          "change_pct": -18.5792,
+          "market_cap": 110400086,
+          "macd": {
+            "macd": 0.206511,
+            "signal": 0.154805,
+            "latest_histogram": 0.051706,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": 0.105901
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.100389
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.092055
+              },
+              {
+                "date": "2026-12-14",
+                "value": 0.084095
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.051706
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CAPR",
+          "name": "Capricor Therapeutics Inc",
+          "change_pct": -18.4615,
+          "market_cap": 111051438,
+          "macd": {
+            "macd": -1.407383,
+            "signal": -1.450285,
+            "latest_histogram": 0.042902,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": -0.17092
+              },
+              {
+                "date": "2026-12-10",
+                "value": -0.098898
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.037848
+              },
+              {
+                "date": "2026-12-14",
+                "value": 0.018315
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.042902
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ZSQR",
+          "name": "Z Squared Inc. Common Stock",
+          "change_pct": -17.9331,
+          "market_cap": 159694053,
+          "macd": {
+            "macd": -0.089268,
+            "signal": -0.284241,
+            "latest_histogram": 0.194972,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": 0.051855
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.047165
+              },
+              {
+                "date": "2026-12-11",
+                "value": 0.130414
+              },
+              {
+                "date": "2026-12-14",
+                "value": 0.19775
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.194972
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "XHG",
+          "name": "XChange TEC.INC American Depositary Shares",
+          "change_pct": -17.5355,
+          "market_cap": 131962691,
+          "macd": {
+            "macd": -0.117042,
+            "signal": 0.079054,
+            "latest_histogram": -0.196096,
+            "histogram": [
+              {
+                "date": "2026-12-09",
+                "value": 0.265116
+              },
+              {
+                "date": "2026-12-10",
+                "value": 0.117531
+              },
+              {
+                "date": "2026-12-11",
+                "value": -0.004262
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.110513
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.196096
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
