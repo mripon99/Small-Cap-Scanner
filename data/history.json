@@ -3089,6 +3089,177 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-17",
+      "comparison_session": "2026-12-16",
+      "stocks": [
+        {
+          "ticker": "XHG",
+          "name": "XChange TEC.INC American Depositary Shares",
+          "change_pct": -75.9408,
+          "market_cap": 131962691,
+          "macd": {
+            "macd": -0.423411,
+            "signal": -0.072283,
+            "latest_histogram": -0.351128,
+            "histogram": [
+              {
+                "date": "2026-12-11",
+                "value": -0.004262
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.110513
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.196096
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.254218
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.351128
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "COOT",
+          "name": "Australian Oilseeds Holdings Limited Ordinary Shares",
+          "change_pct": -42.9293,
+          "market_cap": 162689831,
+          "macd": {
+            "macd": -5.710111,
+            "signal": -3.733207,
+            "latest_histogram": -1.976904,
+            "histogram": [
+              {
+                "date": "2026-12-11",
+                "value": -0.62962
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.852456
+              },
+              {
+                "date": "2026-12-15",
+                "value": -1.505012
+              },
+              {
+                "date": "2026-12-16",
+                "value": -1.846052
+              },
+              {
+                "date": "2026-12-17",
+                "value": -1.976904
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TNYA",
+          "name": "Tenaya Therapeutics, Inc. Common Stock",
+          "change_pct": -22.5467,
+          "market_cap": 74076678,
+          "macd": {
+            "macd": -0.028736,
+            "signal": -0.019905,
+            "latest_histogram": -0.008831,
+            "histogram": [
+              {
+                "date": "2026-12-11",
+                "value": -0.001357
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.002552
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.00315
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.004274
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.008831
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CTW",
+          "name": "CTW Class A Ordinary Shares",
+          "change_pct": -16.8119,
+          "market_cap": 66906081,
+          "macd": {
+            "macd": -0.170821,
+            "signal": -0.181312,
+            "latest_histogram": 0.01049,
+            "histogram": [
+              {
+                "date": "2026-12-11",
+                "value": 0.014878
+              },
+              {
+                "date": "2026-12-14",
+                "value": 0.018678
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.018015
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.019653
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.01049
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "WTF",
+          "name": "Waton Financial Limited Ordinary Shares",
+          "change_pct": -15.7546,
+          "market_cap": 57884966,
+          "macd": {
+            "macd": -0.372377,
+            "signal": -0.305963,
+            "latest_histogram": -0.066414,
+            "histogram": [
+              {
+                "date": "2026-12-11",
+                "value": -0.035358
+              },
+              {
+                "date": "2026-12-14",
+                "value": -0.030381
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.044171
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.058377
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.066414
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
