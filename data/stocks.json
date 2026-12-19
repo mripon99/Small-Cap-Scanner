@@ -2,7 +2,7 @@
   "provider": "Massive (Stocks Basic)",
   "session_date": "2026-12-18",
   "comparison_session": "2026-12-17",
-  "updated_at": "2026-12-19 03:50 UTC",
+  "updated_at": "2026-12-19 17:11 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
@@ -11,7 +11,7 @@
       "name": "TROOPS, Inc. Ordinary Shares",
       "close": 0.58,
       "change_pct": -83.4049,
-      "market_cap": 245541934,
+      "market_cap": 70852896,
       "macd": {
         "macd": 0.150584,
         "signal": 0.111854,
@@ -74,78 +74,11 @@
       }
     },
     {
-      "ticker": "EJH",
-      "name": "E-Home Household Service Holdings Limited Ordinary Shares",
-      "close": 0.2407,
-      "change_pct": -65.4216,
-      "market_cap": 76500214,
-      "macd": {
-        "macd": -0.150548,
-        "signal": -0.084572,
-        "latest_histogram": -0.065977,
-        "histogram": [
-          {
-            "date": "2026-12-14",
-            "value": -0.012606
-          },
-          {
-            "date": "2026-12-15",
-            "value": -0.017812
-          },
-          {
-            "date": "2026-12-16",
-            "value": -0.027665
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.034855
-          },
-          {
-            "date": "2026-12-18",
-            "value": -0.065977
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-24",
-          "price": 25.5
-        },
-        {
-          "date": "2026-01-29",
-          "price": 25.5
-        },
-        {
-          "date": "2026-01-28",
-          "price": 25.25
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-18",
-          "price": 0.18
-        },
-        {
-          "date": "2026-12-17",
-          "price": 0.6319
-        },
-        {
-          "date": "2026-12-15",
-          "price": 0.6565
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
       "ticker": "MOBBW",
       "name": "Mobilicom Limited Warrants",
       "close": 0.0761,
       "change_pct": -30.7552,
-      "market_cap": 151904481,
+      "market_cap": 100960096,
       "macd": {
         "macd": -0.159296,
         "signal": -0.19392,
@@ -212,7 +145,7 @@
       "name": "Jyong Biotech Ltd. Ordinary Shares",
       "close": 1.44,
       "change_pct": -28.0,
-      "market_cap": 153663691,
+      "market_cap": 106896480,
       "macd": {
         "macd": -0.003326,
         "signal": 0.039627,
@@ -275,212 +208,11 @@
       }
     },
     {
-      "ticker": "OWLS",
-      "name": "OBOOK Holdings Inc. Class A Common Shares",
-      "close": 0.5385,
-      "change_pct": -25.7241,
-      "market_cap": 113066766,
-      "macd": {
-        "macd": -0.50795,
-        "signal": -0.430757,
-        "latest_histogram": -0.077193,
-        "histogram": [
-          {
-            "date": "2026-12-14",
-            "value": -0.034465
-          },
-          {
-            "date": "2026-12-15",
-            "value": -0.039954
-          },
-          {
-            "date": "2026-12-16",
-            "value": -0.060817
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.068066
-          },
-          {
-            "date": "2026-12-18",
-            "value": -0.077193
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-15",
-          "price": 7.92
-        },
-        {
-          "date": "2025-12-18",
-          "price": 7.3
-        },
-        {
-          "date": "2025-12-16",
-          "price": 7.2958
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-18",
-          "price": 0.5101
-        },
-        {
-          "date": "2026-12-16",
-          "price": 0.6181
-        },
-        {
-          "date": "2026-12-17",
-          "price": 0.68
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "XHG",
-      "name": "XChange TEC.INC American Depositary Shares",
-      "close": 0.2756,
-      "change_pct": -24.6377,
-      "market_cap": 131962691,
-      "macd": {
-        "macd": -0.570475,
-        "signal": -0.171921,
-        "latest_histogram": -0.398554,
-        "histogram": [
-          {
-            "date": "2026-12-14",
-            "value": -0.110513
-          },
-          {
-            "date": "2026-12-15",
-            "value": -0.196096
-          },
-          {
-            "date": "2026-12-16",
-            "value": -0.254218
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.351128
-          },
-          {
-            "date": "2026-12-18",
-            "value": -0.398554
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-12-09",
-          "price": 10.59
-        },
-        {
-          "date": "2026-12-10",
-          "price": 9.8
-        },
-        {
-          "date": "2026-08-13",
-          "price": 7.23
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-17",
-          "price": 0.2369
-        },
-        {
-          "date": "2026-12-18",
-          "price": 0.25
-        },
-        {
-          "date": "2026-02-20",
-          "price": 0.6501
-        }
-      ],
-      "history": {
-        "appearances": 4,
-        "consecutive_appearances": 2,
-        "status": "Continuing"
-      }
-    },
-    {
-      "ticker": "LVWR",
-      "name": "LiveWire Group, Inc.",
-      "close": 0.2037,
-      "change_pct": -24.5556,
-      "market_cap": 103138193,
-      "macd": {
-        "macd": -0.222494,
-        "signal": -0.055868,
-        "latest_histogram": -0.166626,
-        "histogram": [
-          {
-            "date": "2026-12-14",
-            "value": -0.114043
-          },
-          {
-            "date": "2026-12-15",
-            "value": -0.155615
-          },
-          {
-            "date": "2026-12-16",
-            "value": -0.177172
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.173767
-          },
-          {
-            "date": "2026-12-18",
-            "value": -0.166626
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-15",
-          "price": 5.11
-        },
-        {
-          "date": "2025-12-16",
-          "price": 5.06
-        },
-        {
-          "date": "2025-12-18",
-          "price": 4.955
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-16",
-          "price": 0.1305
-        },
-        {
-          "date": "2026-12-15",
-          "price": 0.1892
-        },
-        {
-          "date": "2026-12-18",
-          "price": 0.2
-        }
-      ],
-      "history": {
-        "appearances": 4,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
       "ticker": "HCAC",
       "name": "Hall Chadwick Acquisition Corp Class A Ordinary Shares",
       "close": 6.0,
       "change_pct": -21.6117,
-      "market_cap": 255184341,
+      "market_cap": 175183758,
       "macd": {
         "macd": -0.914691,
         "signal": -0.47803,
@@ -547,7 +279,7 @@
       "name": "BOXABL, Inc. Common stock",
       "close": 0.5048,
       "change_pct": -19.232,
-      "market_cap": 170820138,
+      "market_cap": 122156121,
       "macd": {
         "macd": -0.328434,
         "signal": -0.362904,
@@ -614,7 +346,7 @@
       "name": "ALX Oncology Holdings Inc. Common Stock",
       "close": 1.12,
       "change_pct": -16.4179,
-      "market_cap": 149958499,
+      "market_cap": 144787516,
       "macd": {
         "macd": -0.001027,
         "signal": 0.016281,
@@ -681,7 +413,7 @@
       "name": "Glass House Brands Inc.",
       "close": 1.34,
       "change_pct": -16.25,
-      "market_cap": 178169296,
+      "market_cap": 134127447,
       "macd": {
         "macd": -0.18042,
         "signal": -0.205326,
@@ -748,7 +480,7 @@
       "name": "Upstream Bio, Inc. Common Stock",
       "close": 1.86,
       "change_pct": -15.8371,
-      "market_cap": 89342567,
+      "market_cap": 101949187,
       "macd": {
         "macd": -0.259291,
         "signal": -0.346184,
@@ -811,6 +543,6 @@
       }
     }
   ],
-  "note": "Checked 100 of the session's largest decliners. Found 12 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
+  "note": "Checked 100 of the session's largest decliners. Found 8 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
   "scan_complete": false
 }
