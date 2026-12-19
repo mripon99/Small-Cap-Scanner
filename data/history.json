@@ -3260,6 +3260,408 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-18",
+      "comparison_session": "2026-12-17",
+      "stocks": [
+        {
+          "ticker": "TROO",
+          "name": "TROOPS, Inc. Ordinary Shares",
+          "change_pct": -83.4049,
+          "market_cap": 245541934,
+          "macd": {
+            "macd": 0.150584,
+            "signal": 0.111854,
+            "latest_histogram": 0.038731,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.115973
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.144333
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.168515
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.210443
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.038731
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "EJH",
+          "name": "E-Home Household Service Holdings Limited Ordinary Shares",
+          "change_pct": -65.4216,
+          "market_cap": 76500214,
+          "macd": {
+            "macd": -0.150548,
+            "signal": -0.084572,
+            "latest_histogram": -0.065977,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.012606
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.017812
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.027665
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.034855
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.065977
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOBBW",
+          "name": "Mobilicom Limited Warrants",
+          "change_pct": -30.7552,
+          "market_cap": 151904481,
+          "macd": {
+            "macd": -0.159296,
+            "signal": -0.19392,
+            "latest_histogram": 0.034624,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.029382
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.030836
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.032578
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.035159
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.034624
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MENS",
+          "name": "Jyong Biotech Ltd. Ordinary Shares",
+          "change_pct": -28.0,
+          "market_cap": 153663691,
+          "macd": {
+            "macd": -0.003326,
+            "signal": 0.039627,
+            "latest_histogram": -0.042953,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.015372
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.009213
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.000574
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.004063
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.042953
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "OWLS",
+          "name": "OBOOK Holdings Inc. Class A Common Shares",
+          "change_pct": -25.7241,
+          "market_cap": 113066766,
+          "macd": {
+            "macd": -0.50795,
+            "signal": -0.430757,
+            "latest_histogram": -0.077193,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.034465
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.039954
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.060817
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.068066
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.077193
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "XHG",
+          "name": "XChange TEC.INC American Depositary Shares",
+          "change_pct": -24.6377,
+          "market_cap": 131962691,
+          "macd": {
+            "macd": -0.570475,
+            "signal": -0.171921,
+            "latest_histogram": -0.398554,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.110513
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.196096
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.254218
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.351128
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.398554
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "LVWR",
+          "name": "LiveWire Group, Inc.",
+          "change_pct": -24.5556,
+          "market_cap": 103138193,
+          "macd": {
+            "macd": -0.222494,
+            "signal": -0.055868,
+            "latest_histogram": -0.166626,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.114043
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.155615
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.177172
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.173767
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.166626
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "HCAC",
+          "name": "Hall Chadwick Acquisition Corp Class A Ordinary Shares",
+          "change_pct": -21.6117,
+          "market_cap": 255184341,
+          "macd": {
+            "macd": -0.914691,
+            "signal": -0.47803,
+            "latest_histogram": -0.436661,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.253322
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.37262
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.480758
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.403838
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.436661
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BXBL",
+          "name": "BOXABL, Inc. Common stock",
+          "change_pct": -19.232,
+          "market_cap": 170820138,
+          "macd": {
+            "macd": -0.328434,
+            "signal": -0.362904,
+            "latest_histogram": 0.034471,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.038624
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.03986
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.037725
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.039635
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.034471
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ALXO",
+          "name": "ALX Oncology Holdings Inc. Common Stock",
+          "change_pct": -16.4179,
+          "market_cap": 149958499,
+          "macd": {
+            "macd": -0.001027,
+            "signal": 0.016281,
+            "latest_histogram": -0.017308,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": -0.020816
+              },
+              {
+                "date": "2026-12-15",
+                "value": -0.016008
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.011107
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.006378
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.017308
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "GLAS",
+          "name": "Glass House Brands Inc.",
+          "change_pct": -16.25,
+          "market_cap": 178169296,
+          "macd": {
+            "macd": -0.18042,
+            "signal": -0.205326,
+            "latest_histogram": 0.024906,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.114558
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.08408
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.059554
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.048844
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.024906
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "UPB",
+          "name": "Upstream Bio, Inc. Common Stock",
+          "change_pct": -15.8371,
+          "market_cap": 89342567,
+          "macd": {
+            "macd": -0.259291,
+            "signal": -0.346184,
+            "latest_histogram": 0.086893,
+            "histogram": [
+              {
+                "date": "2026-12-14",
+                "value": 0.034967
+              },
+              {
+                "date": "2026-12-15",
+                "value": 0.03702
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.03808
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.08241
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.086893
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
