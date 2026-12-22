@@ -3530,6 +3530,309 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-21",
+      "comparison_session": "2026-12-18",
+      "stocks": [
+        {
+          "ticker": "BOLD",
+          "name": "Boundless Bio, Inc. Common Stock",
+          "change_pct": -83.7932,
+          "market_cap": 63243189,
+          "macd": {
+            "macd": -4.010534,
+            "signal": 0.338696,
+            "latest_histogram": -4.349229,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.080877
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.06674
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.003454
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.04241
+              },
+              {
+                "date": "2026-12-21",
+                "value": -4.349229
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NSTR",
+          "name": "NorthStar Earth & Space Enterprises, Inc.",
+          "change_pct": -74.4186,
+          "market_cap": 53306482,
+          "macd": {
+            "macd": -0.385249,
+            "signal": -0.421779,
+            "latest_histogram": 0.03653,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.062657
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.065265
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.075442
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.089657
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.03653
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AZI",
+          "name": "Autozi Internet Technology (Global) Ltd. Class A Ordinary Shares",
+          "change_pct": -28.3582,
+          "market_cap": 266727257,
+          "macd": {
+            "macd": -7.276986,
+            "signal": -7.368147,
+            "latest_histogram": 0.091161,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.04679
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.002402
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.00357
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.059894
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.091161
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RPGL",
+          "name": "Republic Power Group Limited Class A Ordinary Shares",
+          "change_pct": -26.8532,
+          "market_cap": 52799162,
+          "macd": {
+            "macd": 7.02577,
+            "signal": 4.604607,
+            "latest_histogram": 2.421163,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 3.460854
+              },
+              {
+                "date": "2026-12-16",
+                "value": 3.701105
+              },
+              {
+                "date": "2026-12-17",
+                "value": 3.823674
+              },
+              {
+                "date": "2026-12-18",
+                "value": 3.526765
+              },
+              {
+                "date": "2026-12-21",
+                "value": 2.421163
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "LCU",
+          "name": "Lion Copper Corp. Common Shares",
+          "change_pct": -24.75,
+          "market_cap": 127925016,
+          "macd": {
+            "macd": 0.727581,
+            "signal": 0.556675,
+            "latest_histogram": 0.170906,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.29435
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.312021
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.313702
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.316683
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.170906
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "FXHO",
+          "name": "UTime Limited Class A Ordinary Shares",
+          "change_pct": -23.3983,
+          "market_cap": 188664057,
+          "macd": {
+            "macd": -0.074908,
+            "signal": -0.348431,
+            "latest_histogram": 0.273523,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.151282
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.171992
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.179598
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.310923
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.273523
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DH",
+          "name": "Definitive Healthcare Corp. Class A Common Stock",
+          "change_pct": -19.0141,
+          "market_cap": 152171819,
+          "macd": {
+            "macd": 0.028996,
+            "signal": 0.062682,
+            "latest_histogram": -0.033686,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.00306
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.0063
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.015109
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.016055
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.033686
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MDIA",
+          "name": "Mediaco Holding Inc. Class A Common Stock",
+          "change_pct": -15.4947,
+          "market_cap": 54604506,
+          "macd": {
+            "macd": -0.096126,
+            "signal": -0.086504,
+            "latest_histogram": -0.009623,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": -0.016903
+              },
+              {
+                "date": "2026-12-16",
+                "value": -0.015584
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.01324
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.007788
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.009623
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TE",
+          "name": "T1 Energy Inc.",
+          "change_pct": -15.3794,
+          "market_cap": 229705988,
+          "macd": {
+            "macd": -0.315106,
+            "signal": -0.309357,
+            "latest_histogram": -0.005748,
+            "histogram": [
+              {
+                "date": "2026-12-15",
+                "value": 0.026435
+              },
+              {
+                "date": "2026-12-16",
+                "value": 0.030897
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.015656
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.005383
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.005748
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
