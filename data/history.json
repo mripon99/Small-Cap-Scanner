@@ -3833,6 +3833,309 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-22",
+      "comparison_session": "2026-12-21",
+      "stocks": [
+        {
+          "ticker": "TROO",
+          "name": "TROOPS, Inc. Ordinary Shares",
+          "change_pct": -49.9719,
+          "market_cap": 86929174,
+          "macd": {
+            "macd": -0.088895,
+            "signal": 0.058994,
+            "latest_histogram": -0.14789,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.168515
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.210443
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.038731
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.063547
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.14789
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOBBW",
+          "name": "Mobilicom Limited Warrants",
+          "change_pct": -33.1956,
+          "market_cap": 96316728,
+          "macd": {
+            "macd": -0.145406,
+            "signal": -0.177413,
+            "latest_histogram": 0.032007,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.032578
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.035159
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.034624
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.034018
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.032007
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "KF",
+          "name": "KOREA FUND, INC",
+          "change_pct": -31.9275,
+          "market_cap": 224800293,
+          "macd": {
+            "macd": -1.286456,
+            "signal": -0.431099,
+            "latest_histogram": -0.855357,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.096322
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.178002
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.155688
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.217064
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.855357
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ALTI",
+          "name": "AlTi Global, Inc. Class A Common Stock",
+          "change_pct": -23.6842,
+          "market_cap": 266222743,
+          "macd": {
+            "macd": -0.024076,
+            "signal": -0.146329,
+            "latest_histogram": 0.122252,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.0459
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.062987
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.096152
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.136797
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.122252
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VIOT",
+          "name": "Viomi Technology Co., Ltd American Depositary Shares",
+          "change_pct": -22.9008,
+          "market_cap": 86392611,
+          "macd": {
+            "macd": -0.023589,
+            "signal": -0.018145,
+            "latest_histogram": -0.005444,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.017399
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.013739
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.012853
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.013723
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.005444
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AIOT",
+          "name": "PowerFleet, Inc. Common Stock",
+          "change_pct": -22.549,
+          "market_cap": 275311688,
+          "macd": {
+            "macd": -0.132908,
+            "signal": -0.113988,
+            "latest_histogram": -0.018921,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": -0.008681
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.002323
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.004083
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.007621
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.018921
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TVGN",
+          "name": "Tevogen Inc. Common Stock",
+          "change_pct": -20.8333,
+          "market_cap": 115380288,
+          "macd": {
+            "macd": -1.362322,
+            "signal": -0.902376,
+            "latest_histogram": -0.459946,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": -0.63915
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.642994
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.579248
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.513129
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.459946
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TRDA",
+          "name": "Entrada Therapeutics, Inc. Common Stock",
+          "change_pct": -20.4225,
+          "market_cap": 166780423,
+          "macd": {
+            "macd": -0.308408,
+            "signal": -0.114882,
+            "latest_histogram": -0.193526,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": -0.127151
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.120084
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.13203
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.140606
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.193526
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ZSQR",
+          "name": "Z Squared Inc. Common Stock",
+          "change_pct": -20.0717,
+          "market_cap": 148515469,
+          "macd": {
+            "macd": -0.016667,
+            "signal": -0.114473,
+            "latest_histogram": 0.097806,
+            "histogram": [
+              {
+                "date": "2026-12-16",
+                "value": 0.161351
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.13851
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.141177
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.140225
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.097806
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
