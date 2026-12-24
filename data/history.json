@@ -4136,6 +4136,177 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-23",
+      "comparison_session": "2026-12-22",
+      "stocks": [
+        {
+          "ticker": "MNOV",
+          "name": "Medicinova, Inc.",
+          "change_pct": -60.3759,
+          "market_cap": 72238062,
+          "macd": {
+            "macd": -0.097589,
+            "signal": -0.025034,
+            "latest_histogram": -0.072555,
+            "histogram": [
+              {
+                "date": "2026-12-17",
+                "value": -0.018839
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.020525
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.022455
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.020557
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.072555
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BNAI",
+          "name": "Brand Engagement Network Inc. Common Stock",
+          "change_pct": -21.0744,
+          "market_cap": 92624072,
+          "macd": {
+            "macd": 1.331289,
+            "signal": 2.06467,
+            "latest_histogram": -0.733381,
+            "histogram": [
+              {
+                "date": "2026-12-17",
+                "value": 0.129695
+              },
+              {
+                "date": "2026-12-18",
+                "value": -0.076731
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.270833
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.457268
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.733381
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "SKIL",
+          "name": "Skillsoft Corp.",
+          "change_pct": -19.4969,
+          "market_cap": 58388959,
+          "macd": {
+            "macd": 0.607359,
+            "signal": 0.069813,
+            "latest_histogram": 0.537546,
+            "histogram": [
+              {
+                "date": "2026-12-17",
+                "value": 0.431072
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.485665
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.53014
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.602387
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.537546
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DJTWW",
+          "name": "Trump Media & Technology Group Corp. Warrants",
+          "change_pct": -18.5031,
+          "market_cap": 225579733,
+          "macd": {
+            "macd": -0.353541,
+            "signal": -0.364629,
+            "latest_histogram": 0.011088,
+            "histogram": [
+              {
+                "date": "2026-12-17",
+                "value": 0.020744
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.020974
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.020275
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.022558
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.011088
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "IH",
+          "name": "iHuman Inc. American depositary shares, each representing five Class A ordinary shares",
+          "change_pct": -18.1159,
+          "market_cap": 70543400,
+          "macd": {
+            "macd": 0.07095,
+            "signal": 0.059194,
+            "latest_histogram": 0.011755,
+            "histogram": [
+              {
+                "date": "2026-12-17",
+                "value": 0.04101
+              },
+              {
+                "date": "2026-12-18",
+                "value": 0.034035
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.029415
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.029637
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.011755
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -1,204 +1,137 @@
 {
   "provider": "Massive (Stocks Basic)",
-  "session_date": "2026-12-22",
-  "comparison_session": "2026-12-21",
-  "updated_at": "2026-12-23 09:44 UTC",
+  "session_date": "2026-12-23",
+  "comparison_session": "2026-12-22",
+  "updated_at": "2026-12-24 10:00 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
     {
-      "ticker": "TROO",
-      "name": "TROOPS, Inc. Ordinary Shares",
-      "close": 0.356,
-      "change_pct": -49.9719,
-      "market_cap": 86929174,
+      "ticker": "MNOV",
+      "name": "Medicinova, Inc.",
+      "close": 0.5587,
+      "change_pct": -60.3759,
+      "market_cap": 72238062,
       "macd": {
-        "macd": -0.088895,
-        "signal": 0.058994,
-        "latest_histogram": -0.14789,
+        "macd": -0.097589,
+        "signal": -0.025034,
+        "latest_histogram": -0.072555,
         "histogram": [
           {
-            "date": "2026-12-16",
-            "value": 0.168515
-          },
-          {
             "date": "2026-12-17",
-            "value": 0.210443
+            "value": -0.018839
           },
           {
             "date": "2026-12-18",
-            "value": 0.038731
+            "value": -0.020525
           },
           {
             "date": "2026-12-21",
-            "value": -0.063547
+            "value": -0.022455
           },
           {
             "date": "2026-12-22",
-            "value": -0.14789
+            "value": -0.020557
+          },
+          {
+            "date": "2026-12-23",
+            "value": -0.072555
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-01-12",
-          "price": 5.2832
+          "date": "2026-09-17",
+          "price": 3.8999
         },
         {
-          "date": "2026-01-13",
-          "price": 5.19
+          "date": "2026-09-18",
+          "price": 3.615
         },
         {
-          "date": "2026-01-08",
-          "price": 4.89
+          "date": "2026-09-21",
+          "price": 3.4
         }
       ],
       "lows": [
         {
-          "date": "2026-12-22",
-          "price": 0.2954
+          "date": "2026-12-23",
+          "price": 0.4
         },
         {
-          "date": "2026-12-18",
-          "price": 0.58
+          "date": "2026-06-15",
+          "price": 1.22
         },
         {
-          "date": "2026-12-21",
-          "price": 0.6014
+          "date": "2025-12-26",
+          "price": 1.23
         }
       ],
       "history": {
-        "appearances": 2,
+        "appearances": 1,
         "consecutive_appearances": 1,
-        "status": "Returning"
+        "status": "New"
       }
     },
     {
-      "ticker": "MOBBW",
-      "name": "Mobilicom Limited Warrants",
-      "close": 0.0485,
-      "change_pct": -33.1956,
-      "market_cap": 96316728,
+      "ticker": "BNAI",
+      "name": "Brand Engagement Network Inc. Common Stock",
+      "close": 9.55,
+      "change_pct": -21.0744,
+      "market_cap": 92624072,
       "macd": {
-        "macd": -0.145406,
-        "signal": -0.177413,
-        "latest_histogram": 0.032007,
+        "macd": 1.331289,
+        "signal": 2.06467,
+        "latest_histogram": -0.733381,
         "histogram": [
           {
-            "date": "2026-12-16",
-            "value": 0.032578
-          },
-          {
             "date": "2026-12-17",
-            "value": 0.035159
+            "value": 0.129695
           },
           {
             "date": "2026-12-18",
-            "value": 0.034624
+            "value": -0.076731
           },
           {
             "date": "2026-12-21",
-            "value": 0.034018
+            "value": -0.270833
           },
           {
             "date": "2026-12-22",
-            "value": 0.032007
+            "value": -0.457268
+          },
+          {
+            "date": "2026-12-23",
+            "value": -0.733381
           }
         ]
       },
       "highs": [
         {
           "date": "2026-01-28",
-          "price": 4.93
+          "price": 86.28
         },
         {
-          "date": "2026-01-27",
-          "price": 4.72
+          "date": "2026-01-29",
+          "price": 68.88
         },
         {
-          "date": "2026-01-22",
-          "price": 4.5
+          "date": "2026-01-26",
+          "price": 67.63
         }
       ],
       "lows": [
         {
-          "date": "2026-11-20",
-          "price": 0.0316
+          "date": "2025-12-26",
+          "price": 1.18
         },
         {
-          "date": "2026-12-22",
-          "price": 0.0406
-        },
-        {
-          "date": "2026-11-23",
-          "price": 0.0416
-        }
-      ],
-      "history": {
-        "appearances": 4,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "KF",
-      "name": "KOREA FUND, INC",
-      "close": 36.8,
-      "change_pct": -31.9275,
-      "market_cap": 224800293,
-      "macd": {
-        "macd": -1.286456,
-        "signal": -0.431099,
-        "latest_histogram": -0.855357,
-        "histogram": [
-          {
-            "date": "2026-12-16",
-            "value": 0.096322
-          },
-          {
-            "date": "2026-12-17",
-            "value": 0.178002
-          },
-          {
-            "date": "2026-12-18",
-            "value": 0.155688
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.217064
-          },
-          {
-            "date": "2026-12-22",
-            "value": -0.855357
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-06-22",
-          "price": 81.9383
-        },
-        {
-          "date": "2026-06-18",
-          "price": 80.27
-        },
-        {
-          "date": "2026-06-03",
-          "price": 78.87
-        }
-      ],
-      "lows": [
-        {
-          "date": "2025-12-17",
-          "price": 34.2
+          "date": "2025-12-24",
+          "price": 1.32
         },
         {
           "date": "2025-12-23",
-          "price": 34.75
-        },
-        {
-          "date": "2025-12-18",
-          "price": 34.81
+          "price": 1.39
         }
       ],
       "history": {
@@ -208,198 +141,64 @@
       }
     },
     {
-      "ticker": "ALTI",
-      "name": "AlTi Global, Inc. Class A Common Stock",
-      "close": 1.74,
-      "change_pct": -23.6842,
-      "market_cap": 266222743,
+      "ticker": "SKIL",
+      "name": "Skillsoft Corp.",
+      "close": 5.12,
+      "change_pct": -19.4969,
+      "market_cap": 58388959,
       "macd": {
-        "macd": -0.024076,
-        "signal": -0.146329,
-        "latest_histogram": 0.122252,
+        "macd": 0.607359,
+        "signal": 0.069813,
+        "latest_histogram": 0.537546,
         "histogram": [
           {
-            "date": "2026-12-16",
-            "value": 0.0459
-          },
-          {
             "date": "2026-12-17",
-            "value": 0.062987
+            "value": 0.431072
           },
           {
             "date": "2026-12-18",
-            "value": 0.096152
+            "value": 0.485665
           },
           {
             "date": "2026-12-21",
-            "value": 0.136797
+            "value": 0.53014
           },
           {
             "date": "2026-12-22",
-            "value": 0.122252
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-01-05",
-          "price": 5.34
-        },
-        {
-          "date": "2025-12-17",
-          "price": 5.2
-        },
-        {
-          "date": "2026-01-06",
-          "price": 5.07
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-09",
-          "price": 1.08
-        },
-        {
-          "date": "2026-12-10",
-          "price": 1.09
-        },
-        {
-          "date": "2026-12-11",
-          "price": 1.12
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "VIOT",
-      "name": "Viomi Technology Co., Ltd American Depositary Shares",
-      "close": 1.01,
-      "change_pct": -22.9008,
-      "market_cap": 86392611,
-      "macd": {
-        "macd": -0.023589,
-        "signal": -0.018145,
-        "latest_histogram": -0.005444,
-        "histogram": [
-          {
-            "date": "2026-12-16",
-            "value": 0.017399
+            "value": 0.602387
           },
           {
-            "date": "2026-12-17",
-            "value": 0.013739
-          },
-          {
-            "date": "2026-12-18",
-            "value": 0.012853
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.013723
-          },
-          {
-            "date": "2026-12-22",
-            "value": -0.005444
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-17",
-          "price": 2.2271
-        },
-        {
-          "date": "2026-10-01",
-          "price": 2.2199
-        },
-        {
-          "date": "2025-12-22",
-          "price": 2.19
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-08-20",
-          "price": 0.6615
-        },
-        {
-          "date": "2026-08-25",
-          "price": 0.6803
-        },
-        {
-          "date": "2026-08-18",
-          "price": 0.6899
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "AIOT",
-      "name": "PowerFleet, Inc. Common Stock",
-      "close": 1.58,
-      "change_pct": -22.549,
-      "market_cap": 275311688,
-      "macd": {
-        "macd": -0.132908,
-        "signal": -0.113988,
-        "latest_histogram": -0.018921,
-        "histogram": [
-          {
-            "date": "2026-12-16",
-            "value": -0.008681
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.002323
-          },
-          {
-            "date": "2026-12-18",
-            "value": 0.004083
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.007621
-          },
-          {
-            "date": "2026-12-22",
-            "value": -0.018921
+            "date": "2026-12-23",
+            "value": 0.537546
           }
         ]
       },
       "highs": [
         {
           "date": "2026-01-15",
-          "price": 5.81
+          "price": 10.6
         },
         {
           "date": "2026-01-16",
-          "price": 5.67
+          "price": 10.175
         },
         {
-          "date": "2026-01-22",
-          "price": 5.6685
+          "date": "2026-01-12",
+          "price": 10.0
         }
       ],
       "lows": [
         {
-          "date": "2026-12-22",
-          "price": 1.49
+          "date": "2026-12-07",
+          "price": 1.43
         },
         {
-          "date": "2026-11-25",
-          "price": 1.72
+          "date": "2026-12-09",
+          "price": 1.43
         },
         {
-          "date": "2026-11-24",
-          "price": 1.835
+          "date": "2026-12-10",
+          "price": 1.44
         }
       ],
       "history": {
@@ -409,131 +208,131 @@
       }
     },
     {
-      "ticker": "TVGN",
-      "name": "Tevogen Inc. Common Stock",
-      "close": 1.33,
-      "change_pct": -20.8333,
-      "market_cap": 115380288,
+      "ticker": "DJTWW",
+      "name": "Trump Media & Technology Group Corp. Warrants",
+      "close": 1.0399,
+      "change_pct": -18.5031,
+      "market_cap": 225579733,
       "macd": {
-        "macd": -1.362322,
-        "signal": -0.902376,
-        "latest_histogram": -0.459946,
+        "macd": -0.353541,
+        "signal": -0.364629,
+        "latest_histogram": 0.011088,
         "histogram": [
           {
-            "date": "2026-12-16",
-            "value": -0.63915
-          },
-          {
             "date": "2026-12-17",
-            "value": -0.642994
+            "value": 0.020744
           },
           {
             "date": "2026-12-18",
-            "value": -0.579248
+            "value": 0.020974
           },
           {
             "date": "2026-12-21",
-            "value": -0.513129
+            "value": 0.020275
           },
           {
             "date": "2026-12-22",
-            "value": -0.459946
+            "value": 0.022558
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.011088
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-01-09",
-          "price": 20.85
+          "date": "2025-12-19",
+          "price": 11.45
+        },
+        {
+          "date": "2025-12-22",
+          "price": 11.2
+        },
+        {
+          "date": "2025-12-23",
+          "price": 9.11
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-23",
+          "price": 1.0
+        },
+        {
+          "date": "2026-12-22",
+          "price": 1.2
+        },
+        {
+          "date": "2026-12-16",
+          "price": 1.25
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "IH",
+      "name": "iHuman Inc. American depositary shares, each representing five Class A ordinary shares",
+      "close": 1.13,
+      "change_pct": -18.1159,
+      "market_cap": 70543400,
+      "macd": {
+        "macd": 0.07095,
+        "signal": 0.059194,
+        "latest_histogram": 0.011755,
+        "histogram": [
+          {
+            "date": "2026-12-17",
+            "value": 0.04101
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.034035
+          },
+          {
+            "date": "2026-12-21",
+            "value": 0.029415
+          },
+          {
+            "date": "2026-12-22",
+            "value": 0.029637
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.011755
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2025-12-29",
+          "price": 2.34
+        },
+        {
+          "date": "2025-12-26",
+          "price": 2.32
         },
         {
           "date": "2025-12-24",
-          "price": 20.4
-        },
-        {
-          "date": "2025-12-19",
-          "price": 19.975
+          "price": 2.29
         }
       ],
       "lows": [
         {
-          "date": "2026-12-22",
-          "price": 1.1801
+          "date": "2026-11-18",
+          "price": 0.65
         },
         {
-          "date": "2026-12-17",
-          "price": 1.4
+          "date": "2026-11-24",
+          "price": 0.74
         },
         {
-          "date": "2026-12-18",
-          "price": 1.4
-        }
-      ],
-      "history": {
-        "appearances": 3,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "TRDA",
-      "name": "Entrada Therapeutics, Inc. Common Stock",
-      "close": 3.39,
-      "change_pct": -20.4225,
-      "market_cap": 166780423,
-      "macd": {
-        "macd": -0.308408,
-        "signal": -0.114882,
-        "latest_histogram": -0.193526,
-        "histogram": [
-          {
-            "date": "2026-12-16",
-            "value": -0.127151
-          },
-          {
-            "date": "2026-12-17",
-            "value": -0.120084
-          },
-          {
-            "date": "2026-12-18",
-            "value": -0.13203
-          },
-          {
-            "date": "2026-12-21",
-            "value": -0.140606
-          },
-          {
-            "date": "2026-12-22",
-            "value": -0.193526
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-05-06",
-          "price": 16.45
-        },
-        {
-          "date": "2026-05-05",
-          "price": 16.19
-        },
-        {
-          "date": "2026-05-04",
-          "price": 16.0
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-22",
-          "price": 3.375
-        },
-        {
-          "date": "2026-10-14",
-          "price": 4.1092
-        },
-        {
-          "date": "2026-12-21",
-          "price": 4.145
+          "date": "2026-11-20",
+          "price": 0.7837
         }
       ],
       "history": {
@@ -541,75 +340,8 @@
         "consecutive_appearances": 1,
         "status": "New"
       }
-    },
-    {
-      "ticker": "ZSQR",
-      "name": "Z Squared Inc. Common Stock",
-      "close": 2.23,
-      "change_pct": -20.0717,
-      "market_cap": 148515469,
-      "macd": {
-        "macd": -0.016667,
-        "signal": -0.114473,
-        "latest_histogram": 0.097806,
-        "histogram": [
-          {
-            "date": "2026-12-16",
-            "value": 0.161351
-          },
-          {
-            "date": "2026-12-17",
-            "value": 0.13851
-          },
-          {
-            "date": "2026-12-18",
-            "value": 0.141177
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.140225
-          },
-          {
-            "date": "2026-12-22",
-            "value": 0.097806
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-04-27",
-          "price": 18.8
-        },
-        {
-          "date": "2026-06-18",
-          "price": 16.85
-        },
-        {
-          "date": "2026-04-30",
-          "price": 16.74
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-01",
-          "price": 1.27
-        },
-        {
-          "date": "2026-12-11",
-          "price": 1.47
-        },
-        {
-          "date": "2026-12-02",
-          "price": 1.51
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
     }
   ],
-  "note": "Checked 100 of the session's largest decliners. Found 9 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
+  "note": "Checked 100 of the session's largest decliners. Found 5 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
   "scan_complete": false
 }
