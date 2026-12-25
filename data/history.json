@@ -4307,6 +4307,177 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-24",
+      "comparison_session": "2026-12-23",
+      "stocks": [
+        {
+          "ticker": "AUC",
+          "name": "ATIF Holdings Limited Ordinary Shares",
+          "change_pct": -26.6393,
+          "market_cap": 53993242,
+          "macd": {
+            "macd": -1.309811,
+            "signal": -1.057224,
+            "latest_histogram": -0.252588,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": -0.320322
+              },
+              {
+                "date": "2026-12-21",
+                "value": -0.288789
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.257769
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.242469
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.252588
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOBBW",
+          "name": "Mobilicom Limited Warrants",
+          "change_pct": -16.2621,
+          "market_cap": 109318160,
+          "macd": {
+            "macd": -0.128772,
+            "signal": -0.161115,
+            "latest_histogram": 0.032343,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": 0.034624
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.034018
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.032007
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.03285
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.032343
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RNTZ",
+          "name": "Rantizo Class A Ordinary Shares",
+          "change_pct": -15.2542,
+          "market_cap": 213591164,
+          "macd": {
+            "macd": -0.098687,
+            "signal": -0.141203,
+            "latest_histogram": 0.042516,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": 0.050352
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.077532
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.098694
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.087307
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.042516
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "HKD",
+          "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+          "change_pct": -14.4123,
+          "market_cap": 202144478,
+          "macd": {
+            "macd": -0.146994,
+            "signal": -0.168897,
+            "latest_histogram": 0.021903,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": 0.0234
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.02392
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.026011
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.027016
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.021903
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AIIO",
+          "name": "Robo.ai Inc. Class B Ordinary Shares",
+          "change_pct": -12.3001,
+          "market_cap": 76725672,
+          "macd": {
+            "macd": -0.759107,
+            "signal": -0.959773,
+            "latest_histogram": 0.200666,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": 0.525174
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.487047
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.384604
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.315264
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.200666
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

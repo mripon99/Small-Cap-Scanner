@@ -1,204 +1,271 @@
 {
   "provider": "Massive (Stocks Basic)",
-  "session_date": "2026-12-23",
-  "comparison_session": "2026-12-22",
-  "updated_at": "2026-12-24 10:00 UTC",
+  "session_date": "2026-12-24",
+  "comparison_session": "2026-12-23",
+  "updated_at": "2026-12-25 10:03 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
     {
-      "ticker": "MNOV",
-      "name": "Medicinova, Inc.",
-      "close": 0.5587,
-      "change_pct": -60.3759,
-      "market_cap": 72238062,
+      "ticker": "AUC",
+      "name": "ATIF Holdings Limited Ordinary Shares",
+      "close": 1.79,
+      "change_pct": -26.6393,
+      "market_cap": 53993242,
       "macd": {
-        "macd": -0.097589,
-        "signal": -0.025034,
-        "latest_histogram": -0.072555,
+        "macd": -1.309811,
+        "signal": -1.057224,
+        "latest_histogram": -0.252588,
         "histogram": [
           {
-            "date": "2026-12-17",
-            "value": -0.018839
-          },
-          {
             "date": "2026-12-18",
-            "value": -0.020525
+            "value": -0.320322
           },
           {
             "date": "2026-12-21",
-            "value": -0.022455
+            "value": -0.288789
           },
           {
             "date": "2026-12-22",
-            "value": -0.020557
+            "value": -0.257769
           },
           {
             "date": "2026-12-23",
-            "value": -0.072555
+            "value": -0.242469
+          },
+          {
+            "date": "2026-12-24",
+            "value": -0.252588
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-09-17",
-          "price": 3.8999
+          "date": "2026-10-09",
+          "price": 9.4
         },
         {
           "date": "2026-09-18",
-          "price": 3.615
+          "price": 9.33
         },
         {
           "date": "2026-09-21",
-          "price": 3.4
+          "price": 9.33
         }
       ],
       "lows": [
         {
+          "date": "2026-12-24",
+          "price": 1.64
+        },
+        {
+          "date": "2026-12-17",
+          "price": 2.39
+        },
+        {
           "date": "2026-12-23",
-          "price": 0.4
-        },
-        {
-          "date": "2026-06-15",
-          "price": 1.22
-        },
-        {
-          "date": "2025-12-26",
-          "price": 1.23
+          "price": 2.39
         }
       ],
       "history": {
-        "appearances": 1,
+        "appearances": 5,
         "consecutive_appearances": 1,
-        "status": "New"
+        "status": "Returning"
       }
     },
     {
-      "ticker": "BNAI",
-      "name": "Brand Engagement Network Inc. Common Stock",
-      "close": 9.55,
-      "change_pct": -21.0744,
-      "market_cap": 92624072,
+      "ticker": "MOBBW",
+      "name": "Mobilicom Limited Warrants",
+      "close": 0.069,
+      "change_pct": -16.2621,
+      "market_cap": 109318160,
       "macd": {
-        "macd": 1.331289,
-        "signal": 2.06467,
-        "latest_histogram": -0.733381,
+        "macd": -0.128772,
+        "signal": -0.161115,
+        "latest_histogram": 0.032343,
         "histogram": [
           {
-            "date": "2026-12-17",
-            "value": 0.129695
-          },
-          {
             "date": "2026-12-18",
-            "value": -0.076731
+            "value": 0.034624
           },
           {
             "date": "2026-12-21",
-            "value": -0.270833
+            "value": 0.034018
           },
           {
             "date": "2026-12-22",
-            "value": -0.457268
+            "value": 0.032007
           },
           {
             "date": "2026-12-23",
-            "value": -0.733381
+            "value": 0.03285
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.032343
           }
         ]
       },
       "highs": [
         {
           "date": "2026-01-28",
-          "price": 86.28
+          "price": 4.93
         },
         {
-          "date": "2026-01-29",
-          "price": 68.88
+          "date": "2026-01-27",
+          "price": 4.72
         },
         {
-          "date": "2026-01-26",
-          "price": 67.63
+          "date": "2026-01-22",
+          "price": 4.5
         }
       ],
       "lows": [
         {
-          "date": "2025-12-26",
-          "price": 1.18
+          "date": "2026-11-20",
+          "price": 0.0316
         },
         {
-          "date": "2025-12-24",
-          "price": 1.32
+          "date": "2026-12-22",
+          "price": 0.0406
         },
         {
-          "date": "2025-12-23",
-          "price": 1.39
+          "date": "2026-11-23",
+          "price": 0.0416
         }
       ],
       "history": {
-        "appearances": 1,
+        "appearances": 5,
         "consecutive_appearances": 1,
-        "status": "New"
+        "status": "Returning"
       }
     },
     {
-      "ticker": "SKIL",
-      "name": "Skillsoft Corp.",
-      "close": 5.12,
-      "change_pct": -19.4969,
-      "market_cap": 58388959,
+      "ticker": "RNTZ",
+      "name": "Rantizo Class A Ordinary Shares",
+      "close": 3.0,
+      "change_pct": -15.2542,
+      "market_cap": 213591164,
       "macd": {
-        "macd": 0.607359,
-        "signal": 0.069813,
-        "latest_histogram": 0.537546,
+        "macd": -0.098687,
+        "signal": -0.141203,
+        "latest_histogram": 0.042516,
         "histogram": [
           {
-            "date": "2026-12-17",
-            "value": 0.431072
-          },
-          {
             "date": "2026-12-18",
-            "value": 0.485665
+            "value": 0.050352
           },
           {
             "date": "2026-12-21",
-            "value": 0.53014
+            "value": 0.077532
           },
           {
             "date": "2026-12-22",
-            "value": 0.602387
+            "value": 0.098694
           },
           {
             "date": "2026-12-23",
-            "value": 0.537546
+            "value": 0.087307
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.042516
           }
         ]
       },
       "highs": [
         {
-          "date": "2026-01-15",
-          "price": 10.6
+          "date": "2026-11-11",
+          "price": 5.5
         },
         {
-          "date": "2026-01-16",
-          "price": 10.175
+          "date": "2026-10-21",
+          "price": 5.18
         },
         {
-          "date": "2026-01-12",
-          "price": 10.0
+          "date": "2026-11-12",
+          "price": 5.16
         }
       ],
       "lows": [
         {
-          "date": "2026-12-07",
-          "price": 1.43
+          "date": "2026-11-30",
+          "price": 2.67
         },
         {
           "date": "2026-12-09",
-          "price": 1.43
+          "price": 2.79
         },
         {
           "date": "2026-12-10",
-          "price": 1.44
+          "price": 2.83
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 1,
+        "status": "Returning"
+      }
+    },
+    {
+      "ticker": "HKD",
+      "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+      "close": 0.5505,
+      "change_pct": -14.4123,
+      "market_cap": 202144478,
+      "macd": {
+        "macd": -0.146994,
+        "signal": -0.168897,
+        "latest_histogram": 0.021903,
+        "histogram": [
+          {
+            "date": "2026-12-18",
+            "value": 0.0234
+          },
+          {
+            "date": "2026-12-21",
+            "value": 0.02392
+          },
+          {
+            "date": "2026-12-22",
+            "value": 0.026011
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.027016
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.021903
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-03-02",
+          "price": 2.14
+        },
+        {
+          "date": "2026-06-01",
+          "price": 2.08
+        },
+        {
+          "date": "2026-06-02",
+          "price": 2.045
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-24",
+          "price": 0.5094
+        },
+        {
+          "date": "2026-12-09",
+          "price": 0.58
+        },
+        {
+          "date": "2026-12-10",
+          "price": 0.6001
         }
       ],
       "history": {
@@ -208,137 +275,70 @@
       }
     },
     {
-      "ticker": "DJTWW",
-      "name": "Trump Media & Technology Group Corp. Warrants",
-      "close": 1.0399,
-      "change_pct": -18.5031,
-      "market_cap": 225579733,
+      "ticker": "AIIO",
+      "name": "Robo.ai Inc. Class B Ordinary Shares",
+      "close": 7.13,
+      "change_pct": -12.3001,
+      "market_cap": 76725672,
       "macd": {
-        "macd": -0.353541,
-        "signal": -0.364629,
-        "latest_histogram": 0.011088,
+        "macd": -0.759107,
+        "signal": -0.959773,
+        "latest_histogram": 0.200666,
         "histogram": [
           {
-            "date": "2026-12-17",
-            "value": 0.020744
-          },
-          {
             "date": "2026-12-18",
-            "value": 0.020974
+            "value": 0.525174
           },
           {
             "date": "2026-12-21",
-            "value": 0.020275
+            "value": 0.487047
           },
           {
             "date": "2026-12-22",
-            "value": 0.022558
+            "value": 0.384604
           },
           {
             "date": "2026-12-23",
-            "value": 0.011088
+            "value": 0.315264
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.200666
           }
         ]
       },
       "highs": [
         {
           "date": "2025-12-19",
-          "price": 11.45
+          "price": 265.0
         },
         {
-          "date": "2025-12-22",
-          "price": 11.2
+          "date": "2026-05-14",
+          "price": 230.0
         },
         {
-          "date": "2025-12-23",
-          "price": 9.11
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-23",
-          "price": 1.0
-        },
-        {
-          "date": "2026-12-22",
-          "price": 1.2
-        },
-        {
-          "date": "2026-12-16",
-          "price": 1.25
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "IH",
-      "name": "iHuman Inc. American depositary shares, each representing five Class A ordinary shares",
-      "close": 1.13,
-      "change_pct": -18.1159,
-      "market_cap": 70543400,
-      "macd": {
-        "macd": 0.07095,
-        "signal": 0.059194,
-        "latest_histogram": 0.011755,
-        "histogram": [
-          {
-            "date": "2026-12-17",
-            "value": 0.04101
-          },
-          {
-            "date": "2026-12-18",
-            "value": 0.034035
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.029415
-          },
-          {
-            "date": "2026-12-22",
-            "value": 0.029637
-          },
-          {
-            "date": "2026-12-23",
-            "value": 0.011755
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-29",
-          "price": 2.34
-        },
-        {
-          "date": "2025-12-26",
-          "price": 2.32
-        },
-        {
-          "date": "2025-12-24",
-          "price": 2.29
+          "date": "2026-01-08",
+          "price": 178.15
         }
       ],
       "lows": [
         {
           "date": "2026-11-18",
-          "price": 0.65
+          "price": 4.2319
         },
         {
-          "date": "2026-11-24",
-          "price": 0.74
+          "date": "2026-11-19",
+          "price": 4.4
         },
         {
-          "date": "2026-11-20",
-          "price": 0.7837
+          "date": "2026-11-16",
+          "price": 4.5
         }
       ],
       "history": {
-        "appearances": 1,
+        "appearances": 2,
         "consecutive_appearances": 1,
-        "status": "New"
+        "status": "Returning"
       }
     }
   ],
