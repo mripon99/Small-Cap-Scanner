@@ -4445,6 +4445,243 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-28",
+      "comparison_session": "2026-12-24",
+      "stocks": [
+        {
+          "ticker": "SRFM",
+          "name": "Surf Air Mobility Inc.",
+          "change_pct": -31.7417,
+          "market_cap": 51026744,
+          "macd": {
+            "macd": -0.016486,
+            "signal": -0.041924,
+            "latest_histogram": 0.025438,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": 0.024738
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.030208
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.032937
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.036105
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.025438
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "HKD",
+          "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+          "change_pct": -31.6803,
+          "market_cap": 118200464,
+          "macd": {
+            "macd": -0.158947,
+            "signal": -0.166907,
+            "latest_histogram": 0.00796,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": 0.02392
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.026011
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.027016
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.021903
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.00796
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "OPTU",
+          "name": "Optimum Communications, Inc.",
+          "change_pct": -27.542,
+          "market_cap": 146507862,
+          "macd": {
+            "macd": -0.065805,
+            "signal": -0.055969,
+            "latest_histogram": -0.009836,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": -0.022355
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.016965
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.010938
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.004994
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.009836
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NUCL",
+          "name": "Eagle Nuclear Energy Corp. Common stock",
+          "change_pct": -26.6949,
+          "market_cap": 77029892,
+          "macd": {
+            "macd": -0.210241,
+            "signal": -0.371069,
+            "latest_histogram": 0.160829,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": 0.033046
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.052303
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.079351
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.169671
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.160829
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CHGG",
+          "name": "CHEGG, INC.",
+          "change_pct": -18.516,
+          "market_cap": 52494265,
+          "macd": {
+            "macd": -0.009453,
+            "signal": -0.020066,
+            "latest_histogram": 0.010613,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": 0.01098
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.013587
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.016261
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.017433
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.010613
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BLND",
+          "name": "Blend Labs, Inc.",
+          "change_pct": -16.6362,
+          "market_cap": 130381607,
+          "macd": {
+            "macd": -0.089122,
+            "signal": -0.084475,
+            "latest_histogram": -0.004647,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": -0.004279
+              },
+              {
+                "date": "2026-12-22",
+                "value": -0.004701
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.003663
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.000466
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.004647
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOBBW",
+          "name": "Mobilicom Limited Warrants",
+          "change_pct": -16.5217,
+          "market_cap": 76416578,
+          "macd": {
+            "macd": -0.122275,
+            "signal": -0.153347,
+            "latest_histogram": 0.031072,
+            "histogram": [
+              {
+                "date": "2026-12-21",
+                "value": 0.034018
+              },
+              {
+                "date": "2026-12-22",
+                "value": 0.032007
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.03285
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.032343
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.031072
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }

@@ -1,26 +1,424 @@
 {
   "provider": "Massive (Stocks Basic)",
-  "session_date": "2026-12-24",
-  "comparison_session": "2026-12-23",
-  "updated_at": "2026-12-26 09:36 UTC",
+  "session_date": "2026-12-28",
+  "comparison_session": "2026-12-24",
+  "updated_at": "2026-12-29 10:38 UTC",
   "market_cap_min": 50000000,
   "market_cap_max": 300000000,
   "stocks": [
     {
-      "ticker": "MOBBW",
-      "name": "Mobilicom Limited Warrants",
-      "close": 0.069,
-      "change_pct": -16.2621,
-      "market_cap": 91540692,
+      "ticker": "SRFM",
+      "name": "Surf Air Mobility Inc.",
+      "close": 0.3774,
+      "change_pct": -31.7417,
+      "market_cap": 51026744,
       "macd": {
-        "macd": -0.128772,
-        "signal": -0.161115,
-        "latest_histogram": 0.032343,
+        "macd": -0.016486,
+        "signal": -0.041924,
+        "latest_histogram": 0.025438,
         "histogram": [
           {
-            "date": "2026-12-18",
-            "value": 0.034624
+            "date": "2026-12-21",
+            "value": 0.024738
           },
+          {
+            "date": "2026-12-22",
+            "value": 0.030208
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.032937
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.036105
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.025438
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-01-08",
+          "price": 3.5
+        },
+        {
+          "date": "2026-01-09",
+          "price": 3.3898
+        },
+        {
+          "date": "2026-01-12",
+          "price": 3.24
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-15",
+          "price": 0.2592
+        },
+        {
+          "date": "2026-12-11",
+          "price": 0.265
+        },
+        {
+          "date": "2026-12-14",
+          "price": 0.2701
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "HKD",
+      "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+      "close": 0.3761,
+      "change_pct": -31.6803,
+      "market_cap": 118200464,
+      "macd": {
+        "macd": -0.158947,
+        "signal": -0.166907,
+        "latest_histogram": 0.00796,
+        "histogram": [
+          {
+            "date": "2026-12-21",
+            "value": 0.02392
+          },
+          {
+            "date": "2026-12-22",
+            "value": 0.026011
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.027016
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.021903
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.00796
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-03-02",
+          "price": 2.14
+        },
+        {
+          "date": "2026-06-01",
+          "price": 2.08
+        },
+        {
+          "date": "2026-06-02",
+          "price": 2.045
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-28",
+          "price": 0.3561
+        },
+        {
+          "date": "2026-12-24",
+          "price": 0.5094
+        },
+        {
+          "date": "2026-12-09",
+          "price": 0.58
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 2,
+        "status": "Continuing"
+      }
+    },
+    {
+      "ticker": "OPTU",
+      "name": "Optimum Communications, Inc.",
+      "close": 0.3841,
+      "change_pct": -27.542,
+      "market_cap": 146507862,
+      "macd": {
+        "macd": -0.065805,
+        "signal": -0.055969,
+        "latest_histogram": -0.009836,
+        "histogram": [
+          {
+            "date": "2026-12-21",
+            "value": -0.022355
+          },
+          {
+            "date": "2026-12-22",
+            "value": -0.016965
+          },
+          {
+            "date": "2026-12-23",
+            "value": -0.010938
+          },
+          {
+            "date": "2026-12-24",
+            "value": -0.004994
+          },
+          {
+            "date": "2026-12-28",
+            "value": -0.009836
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-01-12",
+          "price": 2.02
+        },
+        {
+          "date": "2026-01-09",
+          "price": 1.98
+        },
+        {
+          "date": "2026-01-13",
+          "price": 1.98
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-28",
+          "price": 0.3701
+        },
+        {
+          "date": "2026-12-15",
+          "price": 0.4
+        },
+        {
+          "date": "2026-12-16",
+          "price": 0.4
+        }
+      ],
+      "history": {
+        "appearances": 2,
+        "consecutive_appearances": 1,
+        "status": "Returning"
+      }
+    },
+    {
+      "ticker": "NUCL",
+      "name": "Eagle Nuclear Energy Corp. Common stock",
+      "close": 2.595,
+      "change_pct": -26.6949,
+      "market_cap": 77029892,
+      "macd": {
+        "macd": -0.210241,
+        "signal": -0.371069,
+        "latest_histogram": 0.160829,
+        "histogram": [
+          {
+            "date": "2026-12-21",
+            "value": 0.033046
+          },
+          {
+            "date": "2026-12-22",
+            "value": 0.052303
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.079351
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.169671
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.160829
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-04-24",
+          "price": 14.22
+        },
+        {
+          "date": "2026-04-23",
+          "price": 13.85
+        },
+        {
+          "date": "2026-04-16",
+          "price": 13.23
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-16",
+          "price": 1.79
+        },
+        {
+          "date": "2026-12-18",
+          "price": 1.844
+        },
+        {
+          "date": "2026-12-17",
+          "price": 1.855
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "CHGG",
+      "name": "CHEGG, INC.",
+      "close": 0.4722,
+      "change_pct": -18.516,
+      "market_cap": 52494265,
+      "macd": {
+        "macd": -0.009453,
+        "signal": -0.020066,
+        "latest_histogram": 0.010613,
+        "histogram": [
+          {
+            "date": "2026-12-21",
+            "value": 0.01098
+          },
+          {
+            "date": "2026-12-22",
+            "value": 0.013587
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.016261
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.017433
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.010613
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-05-22",
+          "price": 1.56
+        },
+        {
+          "date": "2026-05-26",
+          "price": 1.56
+        },
+        {
+          "date": "2026-05-28",
+          "price": 1.505
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-16",
+          "price": 0.4316
+        },
+        {
+          "date": "2026-11-20",
+          "price": 0.4365
+        },
+        {
+          "date": "2026-12-15",
+          "price": 0.4365
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "BLND",
+      "name": "Blend Labs, Inc.",
+      "close": 0.5472,
+      "change_pct": -16.6362,
+      "market_cap": 130381607,
+      "macd": {
+        "macd": -0.089122,
+        "signal": -0.084475,
+        "latest_histogram": -0.004647,
+        "histogram": [
+          {
+            "date": "2026-12-21",
+            "value": -0.004279
+          },
+          {
+            "date": "2026-12-22",
+            "value": -0.004701
+          },
+          {
+            "date": "2026-12-23",
+            "value": -0.003663
+          },
+          {
+            "date": "2026-12-24",
+            "value": -0.000466
+          },
+          {
+            "date": "2026-12-28",
+            "value": -0.004647
+          }
+        ]
+      },
+      "highs": [
+        {
+          "date": "2026-01-09",
+          "price": 3.435
+        },
+        {
+          "date": "2026-01-13",
+          "price": 3.37
+        },
+        {
+          "date": "2026-01-12",
+          "price": 3.36
+        }
+      ],
+      "lows": [
+        {
+          "date": "2026-12-28",
+          "price": 0.534
+        },
+        {
+          "date": "2026-12-22",
+          "price": 0.6
+        },
+        {
+          "date": "2026-12-23",
+          "price": 0.6137
+        }
+      ],
+      "history": {
+        "appearances": 1,
+        "consecutive_appearances": 1,
+        "status": "New"
+      }
+    },
+    {
+      "ticker": "MOBBW",
+      "name": "Mobilicom Limited Warrants",
+      "close": 0.0576,
+      "change_pct": -16.5217,
+      "market_cap": 76416578,
+      "macd": {
+        "macd": -0.122275,
+        "signal": -0.153347,
+        "latest_histogram": 0.031072,
+        "histogram": [
           {
             "date": "2026-12-21",
             "value": 0.034018
@@ -36,6 +434,10 @@
           {
             "date": "2026-12-24",
             "value": 0.032343
+          },
+          {
+            "date": "2026-12-28",
+            "value": 0.031072
           }
         ]
       },
@@ -68,213 +470,12 @@
         }
       ],
       "history": {
-        "appearances": 5,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "RNTZ",
-      "name": "Rantizo Class A Ordinary Shares",
-      "close": 3.0,
-      "change_pct": -15.2542,
-      "market_cap": 181009461,
-      "macd": {
-        "macd": -0.098687,
-        "signal": -0.141203,
-        "latest_histogram": 0.042516,
-        "histogram": [
-          {
-            "date": "2026-12-18",
-            "value": 0.050352
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.077532
-          },
-          {
-            "date": "2026-12-22",
-            "value": 0.098694
-          },
-          {
-            "date": "2026-12-23",
-            "value": 0.087307
-          },
-          {
-            "date": "2026-12-24",
-            "value": 0.042516
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-11-11",
-          "price": 5.5
-        },
-        {
-          "date": "2026-10-21",
-          "price": 5.18
-        },
-        {
-          "date": "2026-11-12",
-          "price": 5.16
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-11-30",
-          "price": 2.67
-        },
-        {
-          "date": "2026-12-09",
-          "price": 2.79
-        },
-        {
-          "date": "2026-12-10",
-          "price": 2.83
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
-      }
-    },
-    {
-      "ticker": "HKD",
-      "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
-      "close": 0.5505,
-      "change_pct": -14.4123,
-      "market_cap": 173010782,
-      "macd": {
-        "macd": -0.146994,
-        "signal": -0.168897,
-        "latest_histogram": 0.021903,
-        "histogram": [
-          {
-            "date": "2026-12-18",
-            "value": 0.0234
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.02392
-          },
-          {
-            "date": "2026-12-22",
-            "value": 0.026011
-          },
-          {
-            "date": "2026-12-23",
-            "value": 0.027016
-          },
-          {
-            "date": "2026-12-24",
-            "value": 0.021903
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2026-03-02",
-          "price": 2.14
-        },
-        {
-          "date": "2026-06-01",
-          "price": 2.08
-        },
-        {
-          "date": "2026-06-02",
-          "price": 2.045
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-12-24",
-          "price": 0.5094
-        },
-        {
-          "date": "2026-12-09",
-          "price": 0.58
-        },
-        {
-          "date": "2026-12-10",
-          "price": 0.6001
-        }
-      ],
-      "history": {
-        "appearances": 1,
-        "consecutive_appearances": 1,
-        "status": "New"
-      }
-    },
-    {
-      "ticker": "AIIO",
-      "name": "Robo.ai Inc. Class B Ordinary Shares",
-      "close": 7.13,
-      "change_pct": -12.3001,
-      "market_cap": 67288320,
-      "macd": {
-        "macd": -0.759107,
-        "signal": -0.959773,
-        "latest_histogram": 0.200666,
-        "histogram": [
-          {
-            "date": "2026-12-18",
-            "value": 0.525174
-          },
-          {
-            "date": "2026-12-21",
-            "value": 0.487047
-          },
-          {
-            "date": "2026-12-22",
-            "value": 0.384604
-          },
-          {
-            "date": "2026-12-23",
-            "value": 0.315264
-          },
-          {
-            "date": "2026-12-24",
-            "value": 0.200666
-          }
-        ]
-      },
-      "highs": [
-        {
-          "date": "2025-12-19",
-          "price": 265.0
-        },
-        {
-          "date": "2026-05-14",
-          "price": 230.0
-        },
-        {
-          "date": "2026-01-08",
-          "price": 178.15
-        }
-      ],
-      "lows": [
-        {
-          "date": "2026-11-18",
-          "price": 4.2319
-        },
-        {
-          "date": "2026-11-19",
-          "price": 4.4
-        },
-        {
-          "date": "2026-11-16",
-          "price": 4.5
-        }
-      ],
-      "history": {
-        "appearances": 2,
-        "consecutive_appearances": 1,
-        "status": "Returning"
+        "appearances": 6,
+        "consecutive_appearances": 2,
+        "status": "Continuing"
       }
     }
   ],
-  "note": "Checked 100 of the session's largest decliners. Found 4 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
+  "note": "Checked 100 of the session's largest decliners. Found 7 stocks in the $50M\u2013$300M market-cap range. Free data-plan request limits may prevent a full list of 50.",
   "scan_complete": false
 }
