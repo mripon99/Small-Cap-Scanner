@@ -4682,6 +4682,309 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-29",
+      "comparison_session": "2026-12-28",
+      "stocks": [
+        {
+          "ticker": "CCOI",
+          "name": "Cogent Communications Holdings, Inc.",
+          "change_pct": -30.5024,
+          "market_cap": 148747280,
+          "macd": {
+            "macd": -0.092262,
+            "signal": -0.244831,
+            "latest_histogram": 0.152569,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.303832
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.284476
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.276544
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.25705
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.152569
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NMAD",
+          "name": "Nomad Power Solutions, Inc. Common Stock",
+          "change_pct": -22.108,
+          "market_cap": 59880826,
+          "macd": {
+            "macd": -0.007177,
+            "signal": -0.007566,
+            "latest_histogram": 0.000389,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.001364
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.014443
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.020318
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.026974
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.000389
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TCRX",
+          "name": "TScan Therapeutics, Inc. Common Stock",
+          "change_pct": -21.147,
+          "market_cap": 298228722,
+          "macd": {
+            "macd": -1.022608,
+            "signal": -1.021888,
+            "latest_histogram": -0.00072,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.000307
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.031888
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.052641
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.020501
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.00072
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VRXA",
+          "name": "Veraxa Biotech AG Ordinary Shares",
+          "change_pct": -21.0227,
+          "market_cap": 196556860,
+          "macd": {
+            "macd": 0.093654,
+            "signal": 0.219895,
+            "latest_histogram": -0.126242,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": -0.011589
+              },
+              {
+                "date": "2026-12-23",
+                "value": -0.037888
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.061401
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.088177
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.126242
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ABLV",
+          "name": "Able View Global Inc. Class B Ordinary Shares",
+          "change_pct": -19.6078,
+          "market_cap": 135843232,
+          "macd": {
+            "macd": 0.142967,
+            "signal": 0.160679,
+            "latest_histogram": -0.017712,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.061516
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.045999
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.041455
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.030531
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.017712
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "APXC",
+          "name": "Apex Critical Metals Corp. American Depositary Shares",
+          "change_pct": -17.4863,
+          "market_cap": 50341833,
+          "macd": {
+            "macd": -0.244194,
+            "signal": -0.284288,
+            "latest_histogram": 0.040094,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.031022
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.048925
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.052889
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.070761
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.040094
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "QNME",
+          "name": "Quanome Technologies, Inc. Common Stock",
+          "change_pct": -16.73,
+          "market_cap": 76583021,
+          "macd": {
+            "macd": -2.911876,
+            "signal": -3.220331,
+            "latest_histogram": 0.308454,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.18062
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.227132
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.267441
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.301137
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.308454
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "HKD",
+          "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+          "change_pct": -16.1127,
+          "market_cap": 99155135,
+          "macd": {
+            "macd": -0.171334,
+            "signal": -0.167792,
+            "latest_histogram": -0.003542,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.026011
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.027016
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.021903
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.00796
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.003542
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NUCL",
+          "name": "Eagle Nuclear Energy Corp. Common stock",
+          "change_pct": -15.9923,
+          "market_cap": 64711046,
+          "macd": {
+            "macd": -0.216376,
+            "signal": -0.340131,
+            "latest_histogram": 0.123754,
+            "histogram": [
+              {
+                "date": "2026-12-22",
+                "value": 0.052303
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.079351
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.169671
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.160829
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.123754
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
