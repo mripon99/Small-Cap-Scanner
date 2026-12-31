@@ -4985,6 +4985,474 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-30",
+      "comparison_session": "2026-12-29",
+      "stocks": [
+        {
+          "ticker": "JEM",
+          "name": "707 Cayman Holdings Limited Class A Ordinary Shares",
+          "change_pct": -42.8571,
+          "market_cap": 62888605,
+          "macd": {
+            "macd": -18.912383,
+            "signal": -17.320315,
+            "latest_histogram": -1.592068,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": -5.641238
+              },
+              {
+                "date": "2026-12-24",
+                "value": -4.323916
+              },
+              {
+                "date": "2026-12-28",
+                "value": -3.337255
+              },
+              {
+                "date": "2026-12-29",
+                "value": -2.335713
+              },
+              {
+                "date": "2026-12-30",
+                "value": -1.592068
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "HKD",
+          "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares)",
+          "change_pct": -35.0238,
+          "market_cap": 99155135,
+          "macd": {
+            "macd": -0.187901,
+            "signal": -0.171814,
+            "latest_histogram": -0.016087,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.027016
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.021903
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.00796
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.003542
+              },
+              {
+                "date": "2026-12-30",
+                "value": -0.016087
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NFE",
+          "name": "New Fortress Energy Inc. Class A Common Stock",
+          "change_pct": -26.3704,
+          "market_cap": 110170496,
+          "macd": {
+            "macd": 0.177103,
+            "signal": 0.048915,
+            "latest_histogram": 0.128188,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": -0.050178
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.038959
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.045122
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.171638
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.128188
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NVX",
+          "name": "NOVONIX Limited American Depository Shares",
+          "change_pct": -24.7573,
+          "market_cap": 51393261,
+          "macd": {
+            "macd": -0.057228,
+            "signal": -0.032925,
+            "latest_histogram": -0.024303,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": -0.004761
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.004645
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.004878
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.007023
+              },
+              {
+                "date": "2026-12-30",
+                "value": -0.024303
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "OWLS",
+          "name": "OBOOK Holdings Inc. Class A Common Shares",
+          "change_pct": -21.4405,
+          "market_cap": 52735046,
+          "macd": {
+            "macd": -0.493879,
+            "signal": -0.499937,
+            "latest_histogram": 0.006058,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": -0.056045
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.042469
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.031979
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.006599
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.006058
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CITR",
+          "name": "CitroTech Inc.",
+          "change_pct": -20.8145,
+          "market_cap": 55157578,
+          "macd": {
+            "macd": -0.016207,
+            "signal": -0.02625,
+            "latest_histogram": 0.010043,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.116873
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.106113
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.064336
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.050472
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.010043
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "AVXL",
+          "name": "Anavex Life Sciences",
+          "change_pct": -20.3309,
+          "market_cap": 66111388,
+          "macd": {
+            "macd": -0.074314,
+            "signal": -0.098761,
+            "latest_histogram": 0.024447,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.027385
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.034131
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.036496
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.035328
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.024447
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VAI",
+          "name": "Valor Energy Incorporated Common Stock",
+          "change_pct": -20.2128,
+          "market_cap": 75356732,
+          "macd": {
+            "macd": 0.128121,
+            "signal": 0.12379,
+            "latest_histogram": 0.00433,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": -0.042286
+              },
+              {
+                "date": "2026-12-24",
+                "value": -0.04805
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.050345
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.014225
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.00433
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "DJTWW",
+          "name": "Trump Media & Technology Group Corp. Warrants",
+          "change_pct": -20.01,
+          "market_cap": 216924448,
+          "macd": {
+            "macd": -0.363858,
+            "signal": -0.361187,
+            "latest_histogram": -0.002671,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.011088
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.005372
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.00482
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.006246
+              },
+              {
+                "date": "2026-12-30",
+                "value": -0.002671
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "RFL",
+          "name": "Rafael Holdings, Inc. Class B Common Stock",
+          "change_pct": -18.9873,
+          "market_cap": 82438895,
+          "macd": {
+            "macd": 0.05576,
+            "signal": -0.049838,
+            "latest_histogram": 0.105599,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.005556
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.026955
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.058317
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.10201
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.105599
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MIRA",
+          "name": "MIRA Pharmaceuticals, Inc. Common Stock",
+          "change_pct": -17.9211,
+          "market_cap": 117241623,
+          "macd": {
+            "macd": -5.154654,
+            "signal": -5.628991,
+            "latest_histogram": 0.474338,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.54508
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.482725
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.463681
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.472874
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.474338
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "NCEW",
+          "name": "New Century Logistics (BVI) Limited Ordinary Shares",
+          "change_pct": -17.4101,
+          "market_cap": 62768000,
+          "macd": {
+            "macd": 0.323895,
+            "signal": 0.334216,
+            "latest_histogram": -0.010322,
+            "histogram": [
+              {
+                "date": "2026-12-18",
+                "value": 0.209485
+              },
+              {
+                "date": "2026-12-21",
+                "value": 0.250869
+              },
+              {
+                "date": "2026-12-23",
+                "value": 0.216269
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.219924
+              },
+              {
+                "date": "2026-12-30",
+                "value": -0.010322
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "UP",
+          "name": "Wheels Up Experience Inc.",
+          "change_pct": -17.0213,
+          "market_cap": 68406887,
+          "macd": {
+            "macd": -0.110891,
+            "signal": -0.254104,
+            "latest_histogram": 0.143213,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.089337
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.095727
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.112627
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.147097
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.143213
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "TREO",
+          "name": "Tactical Resources Corp. Common Shares",
+          "change_pct": -16.9666,
+          "market_cap": 52950812,
+          "macd": {
+            "macd": 0.284982,
+            "signal": 0.271546,
+            "latest_histogram": 0.013435,
+            "histogram": [
+              {
+                "date": "2026-12-23",
+                "value": 0.082368
+              },
+              {
+                "date": "2026-12-24",
+                "value": 0.086136
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.088924
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.072243
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.013435
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
