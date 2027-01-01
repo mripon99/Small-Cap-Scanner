@@ -5453,6 +5453,408 @@
           }
         }
       ]
+    },
+    {
+      "session_date": "2026-12-31",
+      "comparison_session": "2026-12-30",
+      "stocks": [
+        {
+          "ticker": "ZSQR",
+          "name": "Z Squared Inc. Common Stock",
+          "change_pct": -27.7778,
+          "market_cap": 96881059,
+          "macd": {
+            "macd": -0.057563,
+            "signal": -0.0524,
+            "latest_histogram": -0.005163,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.056681
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.047826
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.038499
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.040127
+              },
+              {
+                "date": "2026-12-31",
+                "value": -0.005163
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "YDDL",
+          "name": "One and One Green Technologies. Inc Class A Ordinary Shares",
+          "change_pct": -26.2411,
+          "market_cap": 58274666,
+          "macd": {
+            "macd": 0.039682,
+            "signal": -0.017589,
+            "latest_histogram": 0.057272,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.005468
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.007548
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.042823
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.06824
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.057272
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "IHRT",
+          "name": "iHeartMedia, Inc. Class A Common Stock",
+          "change_pct": -22.818,
+          "market_cap": 53257361,
+          "macd": {
+            "macd": -0.091485,
+            "signal": -0.132197,
+            "latest_histogram": 0.040713,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.052826
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.051109
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.050461
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.049247
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.040713
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ZTG",
+          "name": "Zenta Group Company Limited Class A Ordinary Shares",
+          "change_pct": -20.7264,
+          "market_cap": 79487691,
+          "macd": {
+            "macd": -0.240439,
+            "signal": -0.355159,
+            "latest_histogram": 0.11472,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.324183
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.287007
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.202349
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.186178
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.11472
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ZENA",
+          "name": "ZenaTech, Inc. Common Stock",
+          "change_pct": -15.6939,
+          "market_cap": 52301050,
+          "macd": {
+            "macd": -0.073758,
+            "signal": -0.07814,
+            "latest_histogram": 0.004382,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.013244
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.012371
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.010127
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.008318
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.004382
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VAI",
+          "name": "Valor Energy Incorporated Common Stock",
+          "change_pct": -15.3333,
+          "market_cap": 50905877,
+          "macd": {
+            "macd": 0.083062,
+            "signal": 0.115645,
+            "latest_histogram": -0.032583,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": -0.04805
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.050345
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.014225
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.00433
+              },
+              {
+                "date": "2026-12-31",
+                "value": -0.032583
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "ENRD",
+          "name": "Einride AB American Depositary Shares",
+          "change_pct": -15.1853,
+          "market_cap": 104070910,
+          "macd": {
+            "macd": -0.294697,
+            "signal": -0.38569,
+            "latest_histogram": 0.090994,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": -0.018425
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.004997
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.047675
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.07971
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.090994
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "BPAC",
+          "name": "Blueport Acquisition Ltd Class A Ordinary Shares",
+          "change_pct": -15.1264,
+          "market_cap": 83078438,
+          "macd": {
+            "macd": 0.34677,
+            "signal": 0.164878,
+            "latest_histogram": 0.181892,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": -0.003002
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.001704
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.086905
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.232098
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.181892
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "SABA",
+          "name": "Saba Capital Income & Opportunities Fund II",
+          "change_pct": -14.0283,
+          "market_cap": 178716720,
+          "macd": {
+            "macd": -0.029829,
+            "signal": -0.003504,
+            "latest_histogram": -0.026325,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.038607
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.040858
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.039649
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.043266
+              },
+              {
+                "date": "2026-12-31",
+                "value": -0.026325
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "CHRS",
+          "name": "Coherus Oncology, Inc. Common Stock",
+          "change_pct": -13.9655,
+          "market_cap": 71783030,
+          "macd": {
+            "macd": -0.010284,
+            "signal": -0.02603,
+            "latest_histogram": 0.015745,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.034144
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.031137
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.025418
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.023003
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.015745
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "VRXA",
+          "name": "Veraxa Biotech AG Ordinary Shares",
+          "change_pct": -13.8158,
+          "market_cap": 185244235,
+          "macd": {
+            "macd": -0.004347,
+            "signal": 0.147609,
+            "latest_histogram": -0.151956,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": -0.061401
+              },
+              {
+                "date": "2026-12-28",
+                "value": -0.088177
+              },
+              {
+                "date": "2026-12-29",
+                "value": -0.126242
+              },
+              {
+                "date": "2026-12-30",
+                "value": -0.137191
+              },
+              {
+                "date": "2026-12-31",
+                "value": -0.151956
+              }
+            ]
+          }
+        },
+        {
+          "ticker": "MOVE",
+          "name": "Corvex, Inc. Common Stock",
+          "change_pct": -13.7313,
+          "market_cap": 113112736,
+          "macd": {
+            "macd": -0.281833,
+            "signal": -0.39383,
+            "latest_histogram": 0.111997,
+            "histogram": [
+              {
+                "date": "2026-12-24",
+                "value": 0.212059
+              },
+              {
+                "date": "2026-12-28",
+                "value": 0.217347
+              },
+              {
+                "date": "2026-12-29",
+                "value": 0.218476
+              },
+              {
+                "date": "2026-12-30",
+                "value": 0.174321
+              },
+              {
+                "date": "2026-12-31",
+                "value": 0.111997
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 }
